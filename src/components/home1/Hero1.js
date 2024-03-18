@@ -23,16 +23,16 @@ const Hero1 = () => {
           <div className="container">
             <div className="slider-content">
               <span className="sub-title">
-                25 Years of Experience in web design solutions
+                6 Years of Experience in digital marketing solutions
               </span>
-              <h1>Digital web design solutions agency</h1>
+              <h1>Digital marketing solutions agency</h1>
               <div className="slider-btns">
                 <Link href="/contact">
                   <a className="theme-btn">
                     Get Started Us <i className="fas fa-angle-double-right" />
                   </a>
                 </Link>
-                <Link href="/services">
+                <Link href="/service-details">
                   <a className="theme-btn style-three">
                     Explore Services <i className="fas fa-angle-double-right" />
                   </a>
@@ -54,7 +54,7 @@ const Hero1 = () => {
             </a>
             <span className="video-title cd-headline clip">
               <span className="cd-words-wrapper">
-                <b className="is-visible">Web Design</b>
+                <b className="is-visible">Marketing</b>
                 <b>Development</b>
               </span>
             </span>
@@ -64,7 +64,7 @@ const Hero1 = () => {
           <div className="container">
             <div className="slider-content">
               <span className="sub-title">
-                25 Years of Experience in web design solutions
+                6 Years of Experience in web design solutions
               </span>
               <h1>Digital web design solutions agency</h1>
               <div className="slider-btns">
@@ -105,9 +105,9 @@ const Hero1 = () => {
           <div className="container">
             <div className="slider-content">
               <span className="sub-title">
-                25 Years of Experience in web design solutions
+                4 Years of Experience in Mobile App solutions
               </span>
-              <h1>Digital web design solutions agency</h1>
+              <h1>Mobile Application Development</h1>
               <div className="slider-btns">
                 <Link href="/contact">
                   <a className="theme-btn">
@@ -136,7 +136,7 @@ const Hero1 = () => {
             </a>
             <span className="video-title cd-headline clip">
               <span className="cd-words-wrapper">
-                <b className="is-visible">Web Design</b>
+                <b className="is-visible">Mobile App</b>
                 <b>Development</b>
               </span>
             </span>

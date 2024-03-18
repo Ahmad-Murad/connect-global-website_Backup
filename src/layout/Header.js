@@ -26,7 +26,7 @@ const Header1 = () => {
                 <Link href="/">
                   <a>
                     <img
-                      src="assets/images/logos/logo-two.png"
+                      src="assets/images/logos/new-main.png"
                       alt="Logo"
                       title="Logo"
                     />
@@ -43,7 +43,7 @@ const Header1 = () => {
                     <Link href="/">
                       <a>
                         <img
-                          src="assets/images/logos/logo-two.png"
+                          src="assets/images/logos/blackconnect-2.png"
                           alt="Logo"
                           title="Logo"
                         />
@@ -267,7 +267,7 @@ const DefaultHeader = () => {
                 <Link href="/">
                   <a>
                     <img
-                      src="assets/images/logos/logo.png"
+                      src="assets/images/logos/blackconnect-2.png"
                       alt="Logo"
                       title="Logo"
                     />
@@ -284,7 +284,7 @@ const DefaultHeader = () => {
                     <Link href="/">
                       <a>
                         <img
-                          src="assets/images/logos/logo.png"
+                          src="assets/images/blackconnect-2.png"
                           alt="Logo"
                           title="Logo"
                         />
@@ -311,12 +311,12 @@ const DefaultHeader = () => {
             </div>
             {/* Menu Button */}
             <div className="menu-btns">
-              <Link href="/contact">
+              {/* <Link href="/contact">
                 <a className="login">Log in</a>
-              </Link>
+              </Link> */}
               <Link href="/contact">
                 <a className="theme-btn">
-                  Sign up Free <i className="fas fa-angle-double-right" />
+                  Send Us a message <i className="fas fa-angle-double-right" />
                 </a>
               </Link>
             </div>
@@ -332,76 +332,25 @@ const Menu = () => {
   return (
     <ul className="navigation clearfix">
       <li className="dropdown">
-        <a href="#">Home</a>
-        <ul>
-          <li className="dropdown">
-            <a href="#">MultiPage</a>
-            <ul>
-              <li>
-                <Link href="/">Web Design</Link>
-              </li>
-              <li>
-                <Link href="/index1dark">Web Design Dark</Link>
-              </li>
-              <li>
-                <Link href="/index2">Front End Services</Link>
-              </li>
-              <li>
-                <Link href="/index2dark">Front End Dark</Link>
-              </li>
-              <li>
-                <Link href="/index3">Website Builder</Link>
-              </li>
-            </ul>
-            <div className="dropdown-btn">
-              <span className="fas fa-chevron-down" />
-            </div>
-          </li>
-          <li className="dropdown">
-            <a href="#">OnePage</a>
-            <ul>
-              <li>
-                <Link href="/index1-onepage">Web Design</Link>
-              </li>
-              <li>
-                <Link href="/index1dark-onepage">Web Design Dark</Link>
-              </li>
-              <li>
-                <Link href="/index2-onepage">Front End Services</Link>
-              </li>
-              <li>
-                <Link href="/index2dark-onepage">Front End Dark</Link>
-              </li>
-              <li>
-                <Link href="/index3-onepage">Website Builder</Link>
-              </li>
-            </ul>
-            <div className="dropdown-btn">
-              <span className="fas fa-chevron-down" />
-            </div>
-          </li>
-        </ul>
-        <div className="dropdown-btn">
-          <span className="fas fa-chevron-down" />
-        </div>
+        <a href="http://localhost:3000/">Home</a>
       </li>
       <li className="dropdown">
-        <a href="#">services</a>
-        <ul>
+        <a href="/service-details">services</a>
+        {/* <ul>
           <li>
             <Link href="/services">Popular Services</Link>
           </li>
           <li>
             <Link href="/service-details">service details</Link>
           </li>
-        </ul>
-        <div className="dropdown-btn">
+        </ul> */}
+        {/* <div className="dropdown-btn">
           <span className="fas fa-chevron-down" />
-        </div>
+        </div> */}
       </li>
       <li className="dropdown">
-        <a href="#">Project</a>
-        <ul>
+        <a href="/project-creative">Project</a>
+        {/* <ul>
           <li>
             <Link href="/projects">Project Grid</Link>
           </li>
@@ -417,15 +366,15 @@ const Menu = () => {
         </ul>
         <div className="dropdown-btn">
           <span className="fas fa-chevron-down" />
-        </div>
+        </div> */}
       </li>
       <li className="dropdown">
-        <a href="#">pages</a>
-        <ul>
-          <li>
+        <a href="/about">About us</a>
+        {/* <ul> */}
+          {/* <li>
             <Link href="/about">About us</Link>
-          </li>
-          <li className="dropdown">
+          </li> */}
+          {/* <li className="dropdown">
             <a href="#">Team</a>
             <ul>
               <li>
@@ -438,42 +387,19 @@ const Menu = () => {
             <div className="dropdown-btn">
               <span className="fas fa-chevron-down" />
             </div>
-          </li>
-          <li>
+          </li> */}
+          {/* <li>
             <Link href="/pricing">pricing plan</Link>
           </li>
           <li>
             <Link href="/faqs">faqs &amp; helf</Link>
-          </li>
-          <li>
-            <Link href="/404">404 error</Link>
-          </li>
-        </ul>
-        <div className="dropdown-btn">
+          </li> */}
+        {/* </ul> */}
+        {/* <div className="dropdown-btn">
           <span className="fas fa-chevron-down" />
-        </div>
+        </div> */}
       </li>
-      <li className="dropdown">
-        <a href="#">shop</a>
-        <ul>
-          <li>
-            <Link href="/shop">shop Grid</Link>
-          </li>
-          <li>
-            <Link href="/product-details">Product details</Link>
-          </li>
-          <li>
-            <Link href="/cart">cart page</Link>
-          </li>
-          <li>
-            <Link href="/checkout">checkout</Link>
-          </li>
-        </ul>
-        <div className="dropdown-btn">
-          <span className="fas fa-chevron-down" />
-        </div>
-      </li>
-      <li className="dropdown">
+      {/* <li className="dropdown">
         <a href="#">blog</a>
         <ul>
           <li>
@@ -489,7 +415,7 @@ const Menu = () => {
         <div className="dropdown-btn">
           <span className="fas fa-chevron-down" />
         </div>
-      </li>
+      </li> */}
       <li>
         <Link href="/contact">Contact</Link>
       </li>

@@ -22,14 +22,13 @@ const Footer1 = () => (
             <div className="footer-logo mb-25">
               <Link href="/">
                 <a>
-                  <img src="assets/images/logos/logo-four.png" alt="Logo" />
+                  <img src="assets/images/logos/blackconnect.png" alt="Logo" />
                 </a>
               </Link>
             </div>
             <p>
-              Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-              accusantium doloremq dantium, totam rem aperiam eaqu quae ab illo
-              inventore veritatis et quasi architecto beatae
+            We are full-service Digital Marketing Agency with offices in Tripoli, Dubai and Puebla. 
+            Our professional consultants can help you establish your business objectives.
             </p>
             <div className="social-style-two pt-5">
               <a href="#">
@@ -41,29 +40,29 @@ const Footer1 = () => (
               <a href="#">
                 <i className="fab fa-linkedin-in" />
               </a>
-              <a href="#">
+              {/* <a href="#">
                 <i className="fab fa-behance" />
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
         <div className="col-xl-4 col-md-6">
           <div className="footer-widget widget_nav_menu wow fadeInUp delay-0-4s">
             <h4 className="footer-title">Quick Links</h4>
-            <ul className="list-style-two">
+            <ul className="list-style-five">
               <li>
-                <Link href="/service-details">Wed Design (UI/UX)</Link>
+                <Link href="/service-details">Our Services</Link>
               </li>
               <li>
                 <Link href="/about">About company</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">Web development</Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/team">Meet our teams</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">SEO Optimization</Link>
               </li>
               <li>
@@ -71,19 +70,19 @@ const Footer1 = () => (
               </li>
               <li>
                 <Link href="/service-details">Product Engineering</Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/blog">Latest News</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">Technical Support</Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/contact">Contact</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">Landing Pages Design</Link>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
@@ -104,7 +103,7 @@ const Footer1 = () => (
     <div className="footer-bottom mt-30 pt-25 pb-10">
       <div className="container">
         <div className="copyright-text text-center">
-          <p>© Copyright 2022 Oxence. All right reserved</p>
+          <p>© Copyright 2024 Connect Media. All right reserved</p>
         </div>
       </div>
     </div>
@@ -242,14 +241,13 @@ const DefaultFooter = () => (
             <div className="footer-logo mb-25">
               <Link href="/">
                 <a>
-                  <img src="assets/images/logos/logo-three.png" alt="Logo" />
+                  <img src="assets/images/logos/blackconnect.png" alt="Logo" />
                 </a>
               </Link>
             </div>
             <p>
-              Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-              accusantium doloremq dantium, totam rem aperiam eaqu quae ab illo
-              inventore veritatis et quasi architecto beatae
+            We are full-service Digital Marketing Agency with offices in Tripoli, Dubai and Puebla. 
+            Our professional consultants can help you establish your business objectives.
             </p>
             <div className="social-style-two pt-5">
               <a href="#">
@@ -262,7 +260,7 @@ const DefaultFooter = () => (
                 <i className="fab fa-linkedin-in" />
               </a>
               <a href="#">
-                <i className="fab fa-behance" />
+                <i className="fab fa-instagram" />
               </a>
             </div>
           </div>
@@ -270,20 +268,20 @@ const DefaultFooter = () => (
         <div className="col-xl-4 col-md-6">
           <div className="footer-widget widget_nav_menu wow fadeInUp delay-0-4s">
             <h4 className="footer-title">Quick Links</h4>
-            <ul className="list-style-two">
+            <ul className="list-style-five">
               <li>
-                <Link href="/service-details">Wed Design (UI/UX)</Link>
+                <Link href="/service-details">Our Services</Link>
               </li>
               <li>
                 <Link href="/about">About company</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">Web development</Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/team">Meet our teams</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">SEO Optimization</Link>
               </li>
               <li>
@@ -291,19 +289,19 @@ const DefaultFooter = () => (
               </li>
               <li>
                 <Link href="/service-details">Product Engineering</Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/blog">Latest News</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">Technical Support</Link>
-              </li>
+              </li> */}
               <li>
                 <Link href="/contact">Contact</Link>
               </li>
-              <li>
+              {/* <li>
                 <Link href="/service-details">Landing Pages Design</Link>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
@@ -326,7 +324,7 @@ const DefaultFooter = () => (
         <div className="row align-items-center">
           <div className="col-lg-6">
             <div className="copyright-text text-center text-lg-start">
-              <p>© Copyright 2022 Oxence. All right reserved</p>
+              <p>© Copyright 2024 Connect Media. All right reserved</p>
             </div>
           </div>
           <div className="col-lg-6">

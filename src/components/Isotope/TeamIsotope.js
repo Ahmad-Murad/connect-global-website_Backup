@@ -88,22 +88,22 @@ const TeamIsotope = () => {
             </div>
             <div className="content">
               <h5>
-                <Link href="/team-profile">Richard C. Harrison</Link>
+                <Link href="/team-profile">Saiid Merheb</Link>
               </h5>
-              <span className="designation">Senior Manager</span>
+              <span className="designation">Founder & CEO</span>
               <div className="social-style-one">
-                <a href="#">
+                {/* <a href="#">
                   <i className="fab fa-facebook-f" />
                 </a>
                 <a href="#">
                   <i className="fab fa-twitter" />
-                </a>
+                </a> */}
                 <a href="#">
                   <i className="fab fa-linkedin-in" />
                 </a>
-                <a href="#">
+                {/* <a href="#">
                   <i className="fab fa-instagram" />
-                </a>
+                </a> */}
               </div>
             </div>
           </div>

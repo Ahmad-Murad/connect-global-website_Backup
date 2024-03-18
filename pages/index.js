@@ -17,7 +17,7 @@ const Index = () => {
         {" "}
         <link
           rel="shortcut icon"
-          href="assets/images/favicon1.png"
+          href="assets/images/cropped-logoo.png"
           type="image/x-icon"
         />
       </Head>
@@ -31,7 +31,7 @@ const Index = () => {
           <div className="container">
             <div className="section-title text-center mb-60 wow fadeInUp delay-0-2s">
               <span className="sub-title mb-10">Core Features</span>
-              <h2>Amazing web design features</h2>
+              <h2>Comprehensive Digital Marketing Solutions</h2>
             </div>
             <div className="row row-cols-xl-6 row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center">
               <div className="col wow fadeInUp delay-0-2s">
@@ -39,7 +39,7 @@ const Index = () => {
                   <i className="flaticon-responsive" />
                   <h5>
                     <Link href="/service-details">
-                      <a>Responsive design</a>
+                      <a>Website & App Development</a>
                     </Link>
                   </h5>
                 </div>
@@ -49,7 +49,7 @@ const Index = () => {
                   <i className="flaticon-feature" />
                   <h5>
                     <Link href="/service-details">
-                      <a>Powerful Customization</a>
+                      <a>Content Marketing</a>
                     </Link>
                   </h5>
                 </div>
@@ -59,7 +59,7 @@ const Index = () => {
                   <i className="flaticon-aim" />
                   <h5>
                     <Link href="/service-details">
-                      <a>Cool &amp; modern animations</a>
+                      <a>Social Media Marketing</a>
                     </Link>
                   </h5>
                 </div>
@@ -69,7 +69,7 @@ const Index = () => {
                   <i className="flaticon-seo" />
                   <h5>
                     <Link href="/service-details">
-                      <a>SEO Friendly Coding</a>
+                      <a>Search Engine Optimization</a>
                     </Link>
                   </h5>
                 </div>
@@ -89,7 +89,7 @@ const Index = () => {
                   <i className="flaticon-settings" />
                   <h5>
                     <Link href="/service-details">
-                      <a>Varied Layouts &amp; parallax</a>
+                      <a>Analytics and Reporting</a>
                     </Link>
                   </h5>
                 </div>
@@ -116,18 +116,18 @@ const Index = () => {
                 <div className="about-content-one wow fadeInUp delay-0-4s">
                   <div className="section-title mb-45">
                     <span className="sub-title mb-15">
-                      About digital solutions
+                      About Connect Media
                     </span>
-                    <h2>Best web design solutions agency to growth</h2>
+                    <h2>Empowering Your Digital Success</h2>
                   </div>
                   <ul className="list-style-one">
                     <li>
                       <div className="content">
                         <h4>Company Mission</h4>
                         <p>
-                          Sit amet consectetur adipiscing elit, sed eiusmod
-                          tempor incididunt labore et dolore magna aliqua esuis
-                          suspendisse
+                        Our mission is to empower businesses to succeed in the digital realm by delivering 
+                        innovative and effective marketing solutions that drive growth, 
+                        engagement, and profitability.
                         </p>
                       </div>
                     </li>
@@ -135,19 +135,19 @@ const Index = () => {
                       <div className="content">
                         <h4>Company Vision</h4>
                         <p>
-                          Sit amet consectetur adipiscing elit, sed eiusmod
-                          tempor incididunt labore et dolore magna aliqua esuis
-                          suspendisse
+                        Our vision is to become a global leader in digital marketing, 
+                        known for our commitment to excellence, innovation,
+                        and customer satisfaction.
                         </p>
                       </div>
                     </li>
                     <li>
                       <div className="content">
-                        <h4>Our Philosophy</h4>
+                        <h4>Company Goal</h4>
                         <p>
-                          Sit amet consectetur adipiscing elit, sed eiusmod
-                          tempor incididunt labore et dolore magna aliqua esuis
-                          suspendisse
+                        Our goal is to exceed our clients' expectations by delivering 
+                        results-driven digital marketing strategies and campaigns 
+                        that yield measurable success. 
                         </p>
                       </div>
                     </li>
@@ -176,25 +176,25 @@ const Index = () => {
                     <div className="col-xl-4 col-lg-6 col-md-4 col-sm-6">
                       <div className="counter-item style-two counter-text-wrap wow fadeInRight delay-0-3s">
                         <i className="flaticon-startup" />
-                        <Counter end={2365} />
+                        <Counter end={500} />
                         <span className="counter-title">Projects complete</span>
-                        <p>On the other denonce with righteous indin</p>
+                        <p>Successfully executed to date</p>
                       </div>
                     </div>
                     <div className="col-xl-4 col-lg-6 col-md-4 col-sm-6">
                       <div className="counter-item style-two counter-text-wrap wow fadeInRight delay-0-5s">
                         <i className="flaticon-global" />
-                        <Counter end={5234} />
+                        <Counter end={350} />
                         <span className="counter-title">Global Client’s</span>
-                        <p>On the other denonce with righteous indin</p>
+                        <p>Serving a diverse clients across countries</p>
                       </div>
                     </div>
                     <div className="col-xl-4 col-lg-6 col-md-4 col-sm-6">
                       <div className="counter-item style-two counter-text-wrap wow fadeInRight delay-0-7s">
                         <i className="flaticon-rating" />
-                        <Counter end={8532} />
+                        <Counter end={423} />
                         <span className="counter-title">Happy Customer</span>
-                        <p>On the other denonce with righteous indin</p>
+                        <p>We take pride in our client satisfaction rate</p>
                       </div>
                     </div>
                   </div>
@@ -222,7 +222,7 @@ const Index = () => {
           <div className="container">
             <div className="section-title text-center mb-60 wow fadeInUp delay-0-2s">
               <span className="sub-title mb-10">Core Design Featured</span>
-              <h2>What we provider for website</h2>
+              <h2>What we provide for website</h2>
             </div>
             <div className="row no-gap align-items-center">
               <div className="col-lg-3">
@@ -409,7 +409,7 @@ const Index = () => {
                     </div>
                     <h4>Info Gathering</h4>
                     <p>
-                      Sit amet consectetur adipiscing elit sed eiusmod tempor
+                    We collect essential data and insights about your project
                     </p>
                   </div>
                 </div>
@@ -421,7 +421,7 @@ const Index = () => {
                     </div>
                     <h4>Idea Planning</h4>
                     <p>
-                      Sit amet consectetur adipiscing elit sed eiusmod tempor
+                    Our team engages in creative brainstorming sessions to generate innovative ideas
                     </p>
                   </div>
                 </div>
@@ -431,9 +431,9 @@ const Index = () => {
                       <span className="number">03</span>
                       <i className="flaticon-data" />
                     </div>
-                    <h4>Design Analysis</h4>
+                    <h4>Project Analysis</h4>
                     <p>
-                      Sit amet consectetur adipiscing elit sed eiusmod tempor
+                    We conduct a comprehensive analysis of your project, examining factors such as feasibility, scope
                     </p>
                   </div>
                 </div>
@@ -445,7 +445,7 @@ const Index = () => {
                     </div>
                     <h4>Testing &amp; Lunch</h4>
                     <p>
-                      Sit amet consectetur adipiscing elit sed eiusmod tempor
+                    Ensuring that all aspects are executed according to plan and delivering a final product that meets your expectations.
                     </p>
                   </div>
                 </div>
@@ -488,7 +488,7 @@ const Index = () => {
                     <div className="icon">
                       <i className="flaticon-target" />
                     </div>
-                    <h4>We are to work SEO optimization ?</h4>
+                    <h4>We are here to achieve your goal</h4>
                     <Link href="/contact">
                       <a className="details-btn">
                         <i className="far fa-arrow-right" />
@@ -502,7 +502,7 @@ const Index = () => {
         </section>
         {/* CTA Area end */}
         {/* Pricing Two Area start */}
-        <section className="pricing-area-two bgc-lighter pt-240 pb-100 rel z-1">
+        {/* <section className="pricing-area-two bgc-lighter pt-240 pb-100 rel z-1">
           <div className="container">
             <div className="row justify-content-center">
               <div className="col-lg-10">
@@ -643,7 +643,7 @@ const Index = () => {
               alt="Shape"
             />
           </div>
-        </section>
+        </section> */}
         {/* Pricing Two Area end */}
         {/* Testimonial Area Start */}
         <ClientsFeedback />
@@ -667,7 +667,7 @@ const Index = () => {
                       </div>
                       <div className="content">
                         <span className="title">Location</span>
-                        <b className="text">582 Main address, 2nd floor, USA</b>
+                        <b className="text">Lebanon, UAE, Mexico</b>
                       </div>
                     </div>
                     <div className="contact-info-item">
@@ -678,7 +678,7 @@ const Index = () => {
                         <span className="title">Email Address</span>
                         <b className="text">
                           <a href="mailto:support@gmail.com">
-                            support@gmail.com
+                            info@connect-globale.com
                           </a>
                         </b>
                       </div>
@@ -688,9 +688,9 @@ const Index = () => {
                         <i className="far fa-phone" />
                       </div>
                       <div className="content">
-                        <span className="title">Phone No</span>
+                        <span className="title">Phone Number</span>
                         <b className="text">
-                          <a href="callto:+000(123)45699">+000 (123) 456 99</a>
+                          <a href="callto:+000(123)45699">(+961) 79 139 952</a>
                         </b>
                       </div>
                     </div>
@@ -788,18 +788,18 @@ const Index = () => {
                   </div>
                   <div className="content">
                     <span className="date">
-                      <i className="far fa-calendar-alt" /> 25 March 2022
+                      <i className="far fa-calendar-alt" /> 25 March 2023
                     </span>
                     <h4>
                       <Link href="/blog-details">
-                        <a>Easy Ways to Incorporate Customer Feedback</a>
+                        <a>The Ultimate Guide to Effective Social Media Marketing</a>
                       </Link>
                     </h4>
                     <div className="author">
-                      <img src="assets/images/blog/author1.jpg" alt="Author" />
+                      {/* <img src="assets/images/blog/author1.jpg" alt="Author" /> */}
                       <div className="post-by">
                         <span>Post by</span>
-                        <a href="#">Douglas B. Dickens</a>
+                        <a href="#">Connect Media</a>
                       </div>
                     </div>
                   </div>
@@ -816,14 +816,14 @@ const Index = () => {
                     </span>
                     <h4>
                       <Link href="/blog-details">
-                        <a>How to create modern web site for your business?</a>
+                        <a>10 Proven Strategies for Boosting Your Online Presence</a>
                       </Link>
                     </h4>
                     <div className="author">
-                      <img src="assets/images/blog/author2.jpg" alt="Author" />
+                      {/* <img src="assets/images/blog/author2.jpg" alt="Author" /> */}
                       <div className="post-by">
                         <span>Post by</span>
-                        <a href="#">Carson C. Rhodes</a>
+                        <a href="#">Connect Media</a>
                       </div>
                     </div>
                   </div>
@@ -844,10 +844,10 @@ const Index = () => {
                       </Link>
                     </h4>
                     <div className="author">
-                      <img src="assets/images/blog/author3.jpg" alt="Author" />
+                      {/* <img src="assets/images/blog/author3.jpg" alt="Author" /> */}
                       <div className="post-by">
                         <span>Post by</span>
-                        <a href="#">Robert T. Evans</a>
+                        <a href="#">Connect Media</a>
                       </div>
                     </div>
                   </div>
@@ -864,14 +864,14 @@ const Index = () => {
                     </span>
                     <h4>
                       <Link href="/blog-details">
-                        <a>Easy Ways to Incorporate Customer Feedback</a>
+                        <a>How to Create Compelling Visual Content for Your Brand</a>
                       </Link>
                     </h4>
                     <div className="author">
-                      <img src="assets/images/blog/author4.jpg" alt="Author" />
+                      {/* <img src="assets/images/blog/author4.jpg" alt="Author" /> */}
                       <div className="post-by">
                         <span>Post by</span>
-                        <a href="#">Stanley J. Contreras</a>
+                        <a href="#">Connect Media</a>
                       </div>
                     </div>
                   </div>
