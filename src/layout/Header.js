@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from 'next/image';
 import { sideBarToggle } from "../utils";
 import MobileMenu from "./MobileMenu";
 
@@ -25,27 +26,30 @@ const Header1 = () => {
               <div className="logo">
                 <Link href="/">
                   <a>
-                    <img
-                      src="assets/images/logos/new-main.png"
+                    <Image
+                      src="/assets/images/logos/baige-and-blue.png"
                       alt="Logo"
                       title="Logo"
+                      width={140}
+                      height={80}
                     />
                   </a>
                 </Link>
               </div>
             </div>
             <div className="nav-outer clearfix">
-              <MobileMenu logo={"assets/images/logos/logo-two.png"} />
-              {/* Main Menu */}
+              <MobileMenu logo={"assets/images/logos/baige-and-blue.png"} />
               <nav className="main-menu d-none d-lg-block navbar-expand-lg">
                 <div className="navbar-header">
                   <div className="mobile-logo my-15">
                     <Link href="/">
                       <a>
-                        <img
-                          src="assets/images/logos/blackconnect-2.png"
+                        <Image
+                          src="/assets/images/logos/blackconnect-2.png"
                           alt="Logo"
                           title="Logo"
+                          width={120}
+                          height={120}
                         />
                       </a>
                     </Link>
@@ -164,17 +168,21 @@ const Header2 = () => {
               <div className="logo">
                 <Link href="/">
                   <a>
-                    <img
-                      src="assets/images/logos/logo.png"
+                    <Image
+                      src="/assets/images/logos/baige-and-blue.png"
                       alt="Logo"
                       title="Logo"
                       className="logo dark-logo"
+                      width={120}
+                      height={120}
                     />
-                    <img
+                    <Image
                       className="light-logo logo"
-                      src="assets/images/logos/logo-white.png"
+                      src="/assets/images/logos/new-main.png"
                       alt="Logo"
                       title="Logo"
+                      width={120}
+                      height={120}
                     />
                   </a>
                 </Link>
@@ -188,10 +196,12 @@ const Header2 = () => {
                   <div className="mobile-logo my-15">
                     <Link href="/">
                       <a>
-                        <img
-                          src="assets/images/logos/logo.png"
+                        <Image
+                          src="/assets/images/logos/baige-and-blue.png"
                           alt="Logo"
                           title="Logo"
+                          width={120}
+                      height={120}
                         />
                       </a>
                     </Link>
@@ -266,10 +276,12 @@ const DefaultHeader = () => {
               <div className="logo">
                 <Link href="/">
                   <a>
-                    <img
-                      src="assets/images/logos/blackconnect-2.png"
+                    <Image
+                      src="/assets/images/logos/blackconnect-2.png"
                       alt="Logo"
                       title="Logo"
+                      width={120}
+                      height={120}
                     />
                   </a>
                 </Link>
@@ -283,10 +295,12 @@ const DefaultHeader = () => {
                   <div className="mobile-logo my-15">
                     <Link href="/">
                       <a>
-                        <img
-                          src="assets/images/blackconnect-2.png"
+                        <Image
+                          src="/assets/images/blackconnect-2.png"
                           alt="Logo"
                           title="Logo"
+                          width={120}
+                      height={120}
                         />
                       </a>
                     </Link>
@@ -332,10 +346,10 @@ const Menu = () => {
   return (
     <ul className="navigation clearfix">
       <li className="dropdown">
-        <a href="http://localhost:3000/">Home</a>
+        <Link href ="/">Home</Link>
       </li>
       <li className="dropdown">
-        <a href="/service-details">services</a>
+        <Link href ="/service-details">services</Link>
         {/* <ul>
           <li>
             <Link href="/services">Popular Services</Link>
@@ -349,7 +363,7 @@ const Menu = () => {
         </div> */}
       </li>
       <li className="dropdown">
-        <a href="/project-creative">Project</a>
+        <Link href ="/project-creative">Project</Link>
         {/* <ul>
           <li>
             <Link href="/projects">Project Grid</Link>
@@ -369,7 +383,7 @@ const Menu = () => {
         </div> */}
       </li>
       <li className="dropdown">
-        <a href="/about">About us</a>
+        <Link href ="/about">About us</Link>
         {/* <ul> */}
           {/* <li>
             <Link href="/about">About us</Link>
