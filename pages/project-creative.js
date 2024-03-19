@@ -24,8 +24,8 @@ const ProjectsCreative = () => {
               </div>
               <hr />
               <p>
-                Start from scratch or choose over 500 designer made template
-                that you can customize usinghe drag and drop website buildersite
+              Our expert team is dedicated to providing you with a 
+              dashboard that empowers informed decision-making and drives business growth. 
               </p>
               <Link href="/project-details">
                 <a className="theme-btn style-three">

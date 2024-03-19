@@ -14,10 +14,10 @@ function MyApp({ Component, pageProps }) {
   return (
     <Fragment>
       <Head>
-        <title>Oxence - Web Design Company React NextJS Template</title>
+        <title>Connect Media - Digital Marketing Agency</title>
         <link
           rel="shortcut icon"
-          href="assets/images/favicon.png"
+          href="assets/images/cropped-logoo.png"
           type="image/x-icon"
         />
         <link rel="stylesheet" href="assets/css/flaticon.min.css" />

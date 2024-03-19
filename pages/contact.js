@@ -16,9 +16,8 @@ const Contact = () => {
                   </h2>
                 </div>
                 <p>
-                  Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-                  accusantium doloremque lauda tiumes totam rem aperiam, eaque
-                  ipsa quae ab illo inventore veritatis et quasi architecto
+                Tell us about your project and what you’d like to achieve. 
+                One of our advisors will get in touch shortly.
                 </p>
                 <form
                   onSubmit={(e) => e.preventDefault()}
@@ -124,7 +123,7 @@ const Contact = () => {
                   <div className="content">
                     <span className="title">Location</span>
                     <span className="text">
-                      55 Main Street, 2nd Floor, E-Block, New York
+                      Lebanon, UAE, Mexico
                     </span>
                   </div>
                 </div>
@@ -136,12 +135,12 @@ const Contact = () => {
                     <span className="title">email address</span>
                     <span className="text">
                       <a href="mailto:support@gmail.com">
-                        supportweb@gmail.com
+                        info@connect-globale.com
                       </a>
                       <br />
-                      <a href="mailto:websitebuilding.net">
+                      {/* <a href="mailto:websitebuilding.net">
                         websitebuilding.net
-                      </a>
+                      </a> */}
                     </span>
                   </div>
                 </div>
@@ -152,9 +151,9 @@ const Contact = () => {
                   <div className="content">
                     <span className="title">Phone Number</span>
                     <span className="text">
-                      Call <a href="calto:+000(123)45688">+000 (123) 456 88</a>
+                      Lebanon : <a href="calto:(+961) 79 139 952">+961 79 139 952</a>
                       <br />
-                      Whatsapp : +9632145789
+                      UAE : +971 55 122 4211
                     </span>
                   </div>
                 </div>
@@ -171,7 +170,7 @@ const Contact = () => {
                       <i className="fab fa-linkedin-in" />
                     </a>
                     <a href="#">
-                      <i className="fab fa-behance" />
+                      <i className="fab fa-instagram" />
                     </a>
                   </div>
                 </div>

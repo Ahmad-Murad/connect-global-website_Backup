@@ -22,10 +22,10 @@ const About = () => {
                   <h2>We are Professional Digital Team</h2>
                 </div>
                 <p>
-                  Start from scratch or choose from over 500 designer-made
-                  templates that you can fully customize using the drag and drop
-                  website builder. Make your site come to life with video
-                  backgrounds
+                We are more than just a marketing agency, with offices in Lebanon, UAE and Mexico, 
+                we always strive to achieve amazing results for all our clients without exception, 
+                we have a dedicated marketing team whose goal is to constantly develop companies' 
+                businesses marketing strategies and lead them towards high levels of development and creativity.
                 </p>
                 <div className="row pt-15">
                   <div className="col-sm-6">
@@ -33,10 +33,10 @@ const About = () => {
                       <div className="icon">
                         <i className="fas fa-check" />
                       </div>
-                      <h5>Customize Website</h5>
+                      <h5>Communication</h5>
                       <p>
-                        Pick a template customize anything answer or question
-                        website design just you.
+                      We speak freely, we listen earnestly between each 
+                      other and our clients to collaborate effectively.
                       </p>
                     </div>
                   </div>
@@ -45,10 +45,10 @@ const About = () => {
                       <div className="icon">
                         <i className="fas fa-check" />
                       </div>
-                      <h5>Premium Design</h5>
+                      <h5>Honesty</h5>
                       <p>
-                        Start your own blog, add an online store and accept
-                        bookings online always.
+                      Trust and growth can not be achieved 
+                      without honesty and quality in everything.
                       </p>
                     </div>
                   </div>
@@ -93,7 +93,7 @@ const About = () => {
                   </div>
                 </div>
                 <div className="year-of-experience wow zoomIn delay-0-6s">
-                  <span className="number">25</span>
+                  <span className="number">+5</span>
                   Years Of Web Experience
                 </div>
               </div>
@@ -115,28 +115,28 @@ const About = () => {
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item mt-30 counter-text-wrap wow fadeInLeft delay-0-2s">
                   <i className="flaticon-startup" />
-                  <Counter end={2365} />
+                  <Counter end={546} />
                   <span className="counter-title">Projects complete</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item for-margin counter-text-wrap wow fadeInLeft delay-0-4s">
                   <i className="flaticon-global" />
-                  <Counter end={9632} />
+                  <Counter end={1000} />
                   <span className="counter-title">Trusted Global Clients</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item mt-20 counter-text-wrap wow fadeInLeft delay-0-6s">
                   <i className="flaticon-rating" />
-                  <Counter end={2365} />
+                  <Counter end={25} />
                   <span className="counter-title">Expert Team Member</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item for-margin counter-text-wrap wow fadeInLeft delay-0-8s">
                   <i className="flaticon-trophy" />
-                  <Counter end={6763} />
+                  <Counter end={667} />
                   <span className="counter-title">Projects complete</span>
                 </div>
               </div>
@@ -165,17 +165,17 @@ const About = () => {
               <div className="video-content text-white pb-95 rpb-115 wow fadeInLeft delay-0-2s">
                 <div className="section-title mb-30">
                   <h2>
-                    25 years of experience in this world, being the first and
+                    10 years of experience in this world, being the first and
                     foremost choice of business people.
                   </h2>
                 </div>
                 <ul className="list-style-three">
-                  <li>An abundance of resources</li>
-                  <li>Add advanced features</li>
-                  <li>Support that Helps</li>
-                  <li>Edit your mobile view</li>
-                  <li>State of the art security</li>
-                  <li>Optimize search engines</li>
+                  <li>DIGITAL</li>
+                  <li>BRANDING</li>
+                  <li>WEB DESIGN</li>
+                  <li>MOBILE APP</li>
+                  <li>SEO</li>
+                  <li>SOCIAL MEDIA</li>
                 </ul>
               </div>
             </div>

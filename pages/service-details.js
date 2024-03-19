@@ -7,16 +7,16 @@ import Layout from "../src/layout/Layout";
 import PageBanner from "../src/layout/PageBanner";
 const faqsData = [
   {
-    title: "Will you  provide website layout about design ?",
-    dec: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam aperiam eaquey quae abillo inventore",
+    title: "What is Digital Marketing Agency ?",
+    dec: "Digital marketing is any kind of marketing that is geared towards smartphones, laptops, tablets and basically any other device that is capable of connecting to Wi-Fi",
   },
   {
-    title: "How much does cost to design website ?",
+    title: "What services do you provide ?",
     dec: "Fortunately, we aren’t just designers and developers here we are writer strategists, techs and creatives working towards the same end goal our client’s success. As a full-service digital marketing agency",
   },
   {
-    title: "How many revisions can i make the  design ?",
-    dec: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam aperiam eaquey quae abillo inventore",
+    title: "Do I really need a website ?",
+    dec: "Yes! Word of mouth can be great, but a majority of consumers find and research companies online before making any purchases. An online presence gives your company credibility and boosts brand awareness",
   },
   {
     title: "Can i uplode this  design in my personal work?",
@@ -31,8 +31,8 @@ const ServicesDetails = () => {
   return (
     <Layout>
       <PageBanner
-        titleHtml={`Web Design &amp; Develop<span>ment</span>`}
-        titleText="Web Design & Development"
+        titleHtml={`Our Services`}
+        titleText="Our Services"
       />
       <section className="what-we-offer my-130 rel z-1">
         <div className="container">
@@ -44,11 +44,12 @@ const ServicesDetails = () => {
                     What We Offer
                   </span>
                   <h2>
-                    We are Affordable Website Design and Development agency
+                  Connect Media has the experience and professionals to build a 
+                  custom website and use multiple digital marketing strategy.
                   </h2>
                 </div>
                 <p>
-                  25 Years Of Experience In Website Design &amp; Development
+                  10 Years Of Experience In Website Design &amp; APP Development
                 </p>
                 <Link href="/about">
                   <a className="theme-btn mt-15">
@@ -60,19 +61,18 @@ const ServicesDetails = () => {
             <div className="col-xl-5 col-lg-6">
               <div className="what-we-offer-right wow fadeInLeft delay-0-2s">
                 <p>
-                  Web Design with your customer in mind. Modern web design is
-                  more involved than creating an attractive website.
-                  Consideration of user experience, search engine optimization,
-                  ease of use, and technical details are just a few elements
-                  that are involve.
+                We believe in ideas, support people’s journeys and push them to keep on
+                trying so that they do what they want to do with passion, feel happy in
+                the process and fulfilled from the experience. 
+                we are experts in accelerating business growth through intelligent design and marketing.
                 </p>
                 <ul className="list-style-four pt-5">
-                  <li>Responsive Website Design</li>
-                  <li>User Experience Design</li>
-                  <li>CMS and e-Commerce Integration</li>
-                  <li>Website Content Strategy</li>
-                  <li>Cross Browser and Platform Testing</li>
-                  <li>Usability and Competition Analysis</li>
+                  <li>Social Media Marketing</li>
+                  <li>Web Development</li>
+                  <li>Search engine optimization</li>
+                  <li>Content Creation</li>
+                  <li>Marketing strategies</li>
+                  <li>Mobile App development</li>
                 </ul>
               </div>
             </div>
@@ -92,7 +92,7 @@ const ServicesDetails = () => {
                 <h5>Make Strategy</h5>
                 <p>
                   Define objective brand Plans, keyword research &amp;
-                  positioning strategy.
+                  positioning strategy
                 </p>
               </div>
             </div>
@@ -104,7 +104,7 @@ const ServicesDetails = () => {
                 <h5>Website Design</h5>
                 <p>
                   We settle on some initial design drafts for website &amp;
-                  choose one concept.
+                  choose one concept
                 </p>
               </div>
             </div>
@@ -128,7 +128,7 @@ const ServicesDetails = () => {
                 <h5>Project Testing</h5>
                 <p>
                   Our team of experts are always available for any updates you
-                  may need.
+                  may need
                 </p>
               </div>
             </div>
@@ -137,10 +137,9 @@ const ServicesDetails = () => {
                 <div className="icon">
                   <i className="flaticon-goal" />
                 </div>
-                <h5>Project Lunch</h5>
+                <h5>Project Launch</h5>
                 <p>
-                  Sit amet conse adipies elitec eiusmod tempors sncidide sesy
-                  labore
+                We bring your vision to life with precision and enthusiasm
                 </p>
               </div>
             </div>
@@ -166,11 +165,11 @@ const ServicesDetails = () => {
                   <span className="sub-title style-two mb-15">
                     What We Offer
                   </span>
-                  <h2>HTML, CSS &amp; WordPress Development</h2>
+                  <h2>We offer complete WordPress Website design</h2>
                 </div>
                 <p>
                   The easy-to-use, search engine friendly, flexible development
-                  platform is currently used on over 35% of all websites.
+                  platform is currently used on over 50% of all websites.
                   WordPress provides a user friendly content mana gement system
                   (CMS), that allows you to easily make changes on the fly
                 </p>
@@ -251,10 +250,8 @@ const ServicesDetails = () => {
                   <h2>Very Much 91.50% Increase in Organic Traffic</h2>
                 </div>
                 <p>
-                  This lumber supplier started with wanting a new website. After
-                  working with our team, {`they’ve`} now expanded their strategy
-                  with us into several facets of digital marketing and have seen
-                  optimal growth.
+                We develop tailored strategies to increase your sales and attract new customers 
+                upsell you existing customer and even more we attract your competitor’s customer.
                 </p>
                 <Link href="/contact">
                   <a className="theme-btn style-three white-btn mt-15">
@@ -365,7 +362,7 @@ const ServicesDetails = () => {
                       alt="FAQs"
                     />
                     <div className="year-of-experience wow zoomIn delay-0-6s">
-                      <span className="number">25</span>
+                      <span className="number">10</span>
                       Years Of Web Experience
                     </div>
                   </div>
