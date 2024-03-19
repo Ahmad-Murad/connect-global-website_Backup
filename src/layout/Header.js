@@ -48,8 +48,8 @@ const Header1 = () => {
                           src="/assets/images/logos/blackconnect-2.png"
                           alt="Logo"
                           title="Logo"
-                          width={120}
-                          height={120}
+                          width={140}
+                          height={80}
                         />
                       </a>
                     </Link>
@@ -280,8 +280,8 @@ const DefaultHeader = () => {
                       src="/assets/images/logos/blackconnect-2.png"
                       alt="Logo"
                       title="Logo"
-                      width={120}
-                      height={120}
+                      width={160}
+                      height={100}
                     />
                   </a>
                 </Link>

@@ -1,15 +1,16 @@
 import Link from "next/link";
+import Image from 'next/image';
 import { useState } from "react";
 import { Accordion } from "react-bootstrap";
 const MobileMenu = ({ logo }) => {
   const [activeMenu, setActiveMenu] = useState("");
   const [multiMenu, setMultiMenu] = useState("");
   const activeMenuSet = (value) =>
-      setActiveMenu(activeMenu === value ? "" : value),
+    setActiveMenu(activeMenu === value ? "" : value),
     activeLi = (value) =>
       value === activeMenu ? { display: "block" } : { display: "none" };
   const multiMenuSet = (value) =>
-      setMultiMenu(multiMenu === value ? "" : value),
+    setMultiMenu(multiMenu === value ? "" : value),
     multiMenuActiveLi = (value) =>
       value === multiMenu ? { display: "block" } : { display: "none" };
   return (
@@ -19,10 +20,12 @@ const MobileMenu = ({ logo }) => {
           <div className="mobile-logo my-15">
             <Link href="/">
               <a>
-                <img
-                  src={logo ? logo : "assets/images/logos/logo.png"}
+                <Image
+                  src="/assets/images/logos/blackconnect-2.png"
                   alt="Logo"
                   title="Logo"
+                  width={160}
+                  height={100}
                 />
               </a>
             </Link>

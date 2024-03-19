@@ -1,3 +1,5 @@
+/* eslint-disable @next/next/no-img-element */
+import Image from 'next/image';
 import Link from "next/link";
 import { Accordion } from "react-bootstrap";
 import Slider from "react-slick";
@@ -68,10 +70,12 @@ const Index2OnePage = () => {
               <div className="logo-outer">
                 <div className="logo">
                   <a href="index.html">
-                    <img
-                      src="assets/images/logos/logo.png"
+                  <Image
+                      src="/assets/images/logos/blackconnect-2.png"
                       alt="Logo"
                       title="Logo"
+                      width={160}
+                      height={100}
                     />
                   </a>
                 </div>
@@ -83,11 +87,13 @@ const Index2OnePage = () => {
                     <div className="navbar-header">
                       <div className="mobile-logo my-15">
                         <a href="index.html">
-                          <img
-                            src="assets/images/logos/logo-white.png"
-                            alt="Logo"
-                            title="Logo"
-                          />
+                        <Image
+                        src="/assets/images/logos/blackconnect-2.png"
+                        alt="Logo"
+                        title="Logo"
+                        width={160}
+                        height={100}
+                      />
                         </a>
                       </div>
                       {/* Toggle Button */}
