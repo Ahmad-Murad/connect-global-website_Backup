@@ -9,7 +9,7 @@ services:
       - '.:/usr/src/app'
       - '/usr/src/app/node_modules'
     ports:
-      - 3001:3001
+      - 3011:3000
     stdin_open: true
     environment:
       - CHOKIDAR_USEPOLLING=true
