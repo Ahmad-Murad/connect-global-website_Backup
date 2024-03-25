@@ -49,7 +49,7 @@ const ServicesDetails = () => {
                   </h2>
                 </div>
                 <p>
-                  10 Years Of Experience In Website Design &amp; APP Development
+                  10 Years Of Experience In Digital Marketing Solutions
                 </p>
                 <Link href="/about">
                   <a className="theme-btn mt-15">
@@ -67,12 +67,13 @@ const ServicesDetails = () => {
                 we are experts in accelerating business growth through intelligent design and marketing.
                 </p>
                 <ul className="list-style-four pt-5">
-                  <li>Social Media Marketing</li>
+                  <li>Social Media Management</li>
                   <li>Web Development</li>
                   <li>Search engine optimization</li>
                   <li>Content Creation</li>
                   <li>Marketing strategies</li>
                   <li>Mobile App development</li>
+                  <li>Video and Photoshooting</li>
                 </ul>
               </div>
             </div>
@@ -147,6 +148,46 @@ const ServicesDetails = () => {
         </div>
       </section>
       {/* Features Area end */}
+      {/* digital media Area start */}
+      <section className="responsive-design-area mb-130 rel z-1">
+        <div className="container">
+          <div className="row large-gap align-items-center">
+            <div className="col-lg-6">
+              <div className="responsive-design-content rmb-65 wow fadeInLeft delay-0-2s">
+                <div className="section-title mb-25">
+                  <span className="sub-title style-two mb-15">
+                    Social Media Management
+                  </span>
+                  <h2>Boost Your Brand with Expert Social Media Management</h2>
+                </div>
+                <p>
+                Elevate your brand's online presence with our comprehensive social media management services.
+                From content creation to community engagement, we help you maximize your social media potential.
+                </p>
+                <ul className="list-style-four pt-5 pb-30">
+                  <li>Strategic Planning</li>
+                  <li>Engaging Content</li>
+                  <li>Performance Tracking</li>
+                </ul>
+                <Link href="/about">
+                  <a className="theme-btn style-two mt-15">
+                    Learn More <i className="fas fa-angle-double-right" />
+                  </a>
+                </Link>
+              </div>
+            </div>
+            <div className="col-lg-6">
+              <div className="responsive-design-image wow fadeInRight delay-0-2s">
+                <img
+                  src="assets/images/about/statistics-five.png"
+                  alt="Responsive Design"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* socia media Area end */}
       {/* What We Offer Two Area start */}
       <section className="what-we-offer-two mb-130 rel z-1">
         <div className="container">
@@ -197,21 +238,19 @@ const ServicesDetails = () => {
               <div className="responsive-design-content rmb-65 wow fadeInLeft delay-0-2s">
                 <div className="section-title mb-25">
                   <span className="sub-title style-two mb-15">
-                    Responsive Design
+                    App development
                   </span>
-                  <h2>Design For Any Device Responsive Web Design</h2>
+                  <h2>Mobile App Solutions by Connect Media</h2>
                 </div>
                 <p>
-                  Responsive web design allows your website to adapt to and
-                  provide an optimal experience on any device it’s being viewed
-                  from. This means that your website will look great and
-                  function flawlessly for a user on a desktop computer, laptop,
-                  tablet, or smartphone
+                Unlock the full potential of your business with our custom mobile app development services. 
+                Our team of experienced developers is dedicated to creating innovative, 
+                user-friendly mobile applications that cater to your unique needs and objectives.
                 </p>
                 <ul className="list-style-four pt-5 pb-30">
-                  <li>Mobile-friendly</li>
-                  <li>Design for every device</li>
-                  <li>Positive UX &amp; Helps SEO</li>
+                  <li>Tailored Solutions</li>
+                  <li>Seamless User Experience</li>
+                  <li>Ongoing Support</li>
                 </ul>
                 <Link href="/about">
                   <a className="theme-btn style-two mt-15">

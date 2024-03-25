@@ -38,7 +38,7 @@ const Index = () => {
                 <div className="feature-item-five">
                   <i className="flaticon-responsive" />
                   <h5>
-                    <Link href="/service-details">
+                    <Link href="/web-app">
                       <a>Website & App Development</a>
                     </Link>
                   </h5>
@@ -48,7 +48,7 @@ const Index = () => {
                 <div className="feature-item-five">
                   <i className="flaticon-feature" />
                   <h5>
-                    <Link href="/service-details">
+                    <Link href="/content">
                       <a>Content Marketing</a>
                     </Link>
                   </h5>
@@ -58,8 +58,8 @@ const Index = () => {
                 <div className="feature-item-five">
                   <i className="flaticon-aim" />
                   <h5>
-                    <Link href="/service-details">
-                      <a>Social Media Marketing</a>
+                    <Link href="/social-media">
+                      <a>Social Media Management</a>
                     </Link>
                   </h5>
                 </div>
@@ -68,7 +68,7 @@ const Index = () => {
                 <div className="feature-item-five">
                   <i className="flaticon-seo" />
                   <h5>
-                    <Link href="/service-details">
+                    <Link href="/seo">
                       <a>Search Engine Optimization</a>
                     </Link>
                   </h5>
@@ -78,8 +78,8 @@ const Index = () => {
                 <div className="feature-item-five">
                   <i className="flaticon-search-location" />
                   <h5>
-                    <Link href="/service-details">
-                      <a>Best Technical supports</a>
+                    <Link href="/video">
+                      <a>Video and Photoshoot</a>
                     </Link>
                   </h5>
                 </div>
@@ -88,7 +88,7 @@ const Index = () => {
                 <div className="feature-item-five">
                   <i className="flaticon-settings" />
                   <h5>
-                    <Link href="/service-details">
+                    <Link href="/analytics">
                       <a>Analytics and Reporting</a>
                     </Link>
                   </h5>
@@ -388,6 +388,176 @@ const Index = () => {
         {/* Project Area start */}
         <RecentProjects />
         {/* Project Area end */}
+        {/* digital media starts*/}
+        <section className="design-feature-area overflow-hidden pt-130 pb-100 text-white bgc-black-with-lighting rel z-1">
+          <div className="container">
+            <div className="section-title text-center mb-60 wow fadeInUp delay-0-2s">
+              <span className="sub-title mb-10">Core Design Featured</span>
+              <h2>What we provide for Digital Media</h2>
+            </div>
+            <div className="row no-gap align-items-center">
+              <div className="col-lg-3">
+                <div className="feature-left">
+                  <div className="row">
+                    <div className="col-lg-12 col-sm-6">
+                      <div className="service-item style-three wow fadeInRight delay-0-2s">
+                        <div className="icon">
+                          <i className="flaticon-design" />
+                        </div>
+                        <div className="content">
+                          <h4>
+                            <Link href="/service-details">
+                              <a>Social Media Management</a>
+                            </Link>
+                          </h4>
+                          <Link href="/service-details">
+                            <a className="more-btn">
+                              <i className="fal fa-long-arrow-right" />
+                            </a>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="col-lg-12 col-sm-6">
+                      <div className="service-item style-three wow fadeInRight delay-0-3s">
+                        <div className="icon">
+                          <i className="flaticon-web-page" />
+                        </div>
+                        <div className="content">
+                          <h4>
+                            <Link href="/service-details">
+                              <a>Content Creation</a>
+                            </Link>
+                          </h4>
+                          <Link href="/service-details">
+                            <a className="more-btn">
+                              <i className="fal fa-long-arrow-right" />
+                            </a>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-6">
+                <div className="feature-middle rmt-30">
+                  <div className="image wow fadeInUp delay-0-2s">
+                    <img
+                      className="circle-text"
+                      src="assets/images/shapes/feature-image-top.png"
+                      alt="Text"
+                    />
+                    <img
+                      className="round"
+                      src="assets/images/features/feature-middle.png"
+                      alt="Feature Middle"
+                    />
+                  </div>
+                  <div className="row">
+                    <div className="col-sm-6">
+                      <div className="service-item style-three wow fadeInUp delay-0-3s">
+                        <div className="icon">
+                          <i className="flaticon-online" />
+                        </div>
+                        <div className="content">
+                          <h4>
+                            <Link href="/service-details">
+                              <a>Search Engine Optimization</a>
+                            </Link>
+                          </h4>
+                          <Link href="/service-details">
+                            <a className="more-btn">
+                              <i className="fal fa-long-arrow-right" />
+                            </a>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="col-sm-6">
+                      <div className="service-item style-three mt-30 wow fadeInUp delay-0-4s">
+                        <div className="icon">
+                          <i className="flaticon-web-programming" />
+                        </div>
+                        <div className="content">
+                          <h4>
+                            <Link href="/service-details">
+                              <a>Paid Advertising</a>
+                            </Link>
+                          </h4>
+                          <Link href="/service-details">
+                            <a className="more-btn">
+                              <i className="fal fa-long-arrow-right" />
+                            </a>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-3">
+                <div className="feature-right">
+                  <div className="row">
+                    <div className="col-lg-12 col-sm-6">
+                      <div className="service-item style-three mt-100 wow fadeInLeft delay-0-2s">
+                        <div className="icon">
+                          <i className="flaticon-graphic-design" />
+                        </div>
+                        <div className="content">
+                          <h4>
+                            <Link href="/service-details">
+                              <a>Email Marketing</a>
+                            </Link>
+                          </h4>
+                          <Link href="/service-details">
+                            <a className="more-btn">
+                              <i className="fal fa-long-arrow-right" />
+                            </a>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="col-lg-12 col-sm-6">
+                      <div className="service-item style-three wow fadeInLeft delay-0-3s">
+                        <div className="icon">
+                          <i className="flaticon-user-experience" />
+                        </div>
+                        <div className="content">
+                          <h4>
+                            <Link href="/service-details">
+                              <a>Analytics and Reporting</a>
+                            </Link>
+                          </h4>
+                          <Link href="/service-details">
+                            <a className="more-btn">
+                              <i className="fal fa-long-arrow-right" />
+                            </a>
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="design-feature-shapes">
+            <img
+              className="shape dots"
+              src="assets/images/shapes/slider-dots.png"
+              alt="Shape"
+            />
+            <img
+              className="shape wave-line"
+              src="assets/images/shapes/feature-wave-line.png"
+              alt="Shape"
+            />
+          </div>
+        </section>
+        {/* digital media ends */}
+        <br></br>
+        <br></br>
         {/* Working Process Area start */}
         <section className="work-process-area pb-95 rel z-1">
           <div className="container">
@@ -646,6 +816,7 @@ const Index = () => {
         </section> */}
         {/* Pricing Two Area end */}
         {/* Testimonial Area Start */}
+        <br></br>
         <ClientsFeedback />
         {/* Testimonial Area End */}
         {/* Contact Area Start */}
@@ -667,7 +838,7 @@ const Index = () => {
                       </div>
                       <div className="content">
                         <span className="title">Location</span>
-                        <b className="text">Lebanon, UAE, Mexico</b>
+                        <b className="text">Lebanon, UAE</b>
                       </div>
                     </div>
                     <div className="contact-info-item">
@@ -677,7 +848,7 @@ const Index = () => {
                       <div className="content">
                         <span className="title">Email Address</span>
                         <b className="text">
-                          <a href="mailto:support@gmail.com">
+                          <a href="mailto:info@connect-globale.com">
                             info@connect-globale.com
                           </a>
                         </b>
@@ -770,116 +941,7 @@ const Index = () => {
         </section>
         {/* Contact Area End */}
         {/* Blog Area start */}
-        <section className="news-blog-area pt-130 pb-75 rel z-1">
-          <div className="container">
-            <div className="row justify-content-center">
-              <div className="col-lg-10">
-                <div className="section-title text-center mb-60 wow fadeInUp delay-0-2s">
-                  <span className="sub-title mb-15">Get Every Updates</span>
-                  <h2>Read Latest News &amp; Blog</h2>
-                </div>
-              </div>
-            </div>
-            <div className="row large-gap">
-              <div className="col-lg-6">
-                <div className="blog-item wow fadeInUp delay-0-2s">
-                  <div className="image">
-                    <img src="assets/images/blog/blog1.jpg" alt="Blog" />
-                  </div>
-                  <div className="content">
-                    <span className="date">
-                      <i className="far fa-calendar-alt" /> 25 March 2023
-                    </span>
-                    <h4>
-                      <Link href="/blog-details">
-                        <a>The Ultimate Guide to Effective Social Media Marketing</a>
-                      </Link>
-                    </h4>
-                    <div className="author">
-                      {/* <img src="assets/images/blog/author1.jpg" alt="Author" /> */}
-                      <div className="post-by">
-                        <span>Post by</span>
-                        <a href="#">Connect Media</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div className="blog-item wow fadeInUp delay-0-4s">
-                  <div className="image">
-                    <img src="assets/images/blog/blog2.jpg" alt="Blog" />
-                  </div>
-                  <div className="content">
-                    <span className="date">
-                      <i className="far fa-calendar-alt" /> 27 March 2022
-                    </span>
-                    <h4>
-                      <Link href="/blog-details">
-                        <a>10 Proven Strategies for Boosting Your Online Presence</a>
-                      </Link>
-                    </h4>
-                    <div className="author">
-                      {/* <img src="assets/images/blog/author2.jpg" alt="Author" /> */}
-                      <div className="post-by">
-                        <span>Post by</span>
-                        <a href="#">Connect Media</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div className="blog-item wow fadeInUp delay-0-2s">
-                  <div className="image">
-                    <img src="assets/images/blog/blog3.jpg" alt="Blog" />
-                  </div>
-                  <div className="content">
-                    <span className="date">
-                      <i className="far fa-calendar-alt" /> 25 March 2022
-                    </span>
-                    <h4>
-                      <Link href="/blog-details">
-                        <a>How to digital marketing work social networking?</a>
-                      </Link>
-                    </h4>
-                    <div className="author">
-                      {/* <img src="assets/images/blog/author3.jpg" alt="Author" /> */}
-                      <div className="post-by">
-                        <span>Post by</span>
-                        <a href="#">Connect Media</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-6">
-                <div className="blog-item wow fadeInUp delay-0-4s">
-                  <div className="image">
-                    <img src="assets/images/blog/blog4.jpg" alt="Blog" />
-                  </div>
-                  <div className="content">
-                    <span className="date">
-                      <i className="far fa-calendar-alt" /> 25 March 2022
-                    </span>
-                    <h4>
-                      <Link href="/blog-details">
-                        <a>How to Create Compelling Visual Content for Your Brand</a>
-                      </Link>
-                    </h4>
-                    <div className="author">
-                      {/* <img src="assets/images/blog/author4.jpg" alt="Author" /> */}
-                      <div className="post-by">
-                        <span>Post by</span>
-                        <a href="#">Connect Media</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        
       </Layout>
     </Fragment>
   );

@@ -22,7 +22,7 @@ const About = () => {
                   <h2>We are Professional Digital Team</h2>
                 </div>
                 <p>
-                We are more than just a marketing agency, with offices in Lebanon, UAE and Mexico, 
+                We are more than just a marketing agency, with offices in Lebanon and UAE. 
                 we always strive to achieve amazing results for all our clients without exception, 
                 we have a dedicated marketing team whose goal is to constantly develop companies' 
                 businesses marketing strategies and lead them towards high levels of development and creativity.
@@ -54,14 +54,14 @@ const About = () => {
                   </div>
                 </div>
                 <div className="ww-do-btns">
-                  <Link href="/about">
+                  <Link href="/contact">
                     <a className="theme-btn mt-15">
                       Create Your Website{" "}
                       <i className="fas fa-angle-double-right" />
                     </a>
                   </Link>
                   <a
-                    href="https://www.youtube.com/watch?v=9Y7ma241N8k"
+                    href="https://youtube.com/@connectglobale5593?si=iX0iTf8LabMSjyOa"
                     className="mfp-iframe video-play-text mt-15"
                   >
                     <i className="fas fa-play" /> <span>Watch Videos</span>
@@ -115,29 +115,29 @@ const About = () => {
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item mt-30 counter-text-wrap wow fadeInLeft delay-0-2s">
                   <i className="flaticon-startup" />
-                  <Counter end={546} />
+                  <Counter end={100} />
                   <span className="counter-title">Projects complete</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item for-margin counter-text-wrap wow fadeInLeft delay-0-4s">
                   <i className="flaticon-global" />
-                  <Counter end={1000} />
+                  <Counter end={55} />
                   <span className="counter-title">Trusted Global Clients</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item mt-20 counter-text-wrap wow fadeInLeft delay-0-6s">
                   <i className="flaticon-rating" />
-                  <Counter end={25} />
+                  <Counter end={15} />
                   <span className="counter-title">Expert Team Member</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
                 <div className="counter-item for-margin counter-text-wrap wow fadeInLeft delay-0-8s">
                   <i className="flaticon-trophy" />
-                  <Counter end={667} />
-                  <span className="counter-title">Projects complete</span>
+                  <Counter end={8} />
+                  <span className="counter-title">Years of Experience</span>
                 </div>
               </div>
             </div>
@@ -414,10 +414,10 @@ const About = () => {
                 <div className="feature-item-three wow fadeInRight delay-0-3s">
                   <i className="flaticon-technical-support" />
                   <div className="content">
-                    <h4>Customize your site</h4>
+                    <h4>Targeted Audience Engagement</h4>
                     <p>
-                      Sit amet consectetur adipiscing sed eiusmod tempor
-                      incididunt labore et dolore magnaes epsums
+                    We specialize in reaching your specific audience demographics, 
+                    ensuring that your message resonates with the right people at the right time
                     </p>
                   </div>
                 </div>
@@ -426,10 +426,10 @@ const About = () => {
                 <div className="feature-item-three color-two wow fadeInRight delay-0-5s">
                   <i className="flaticon-app-development" />
                   <div className="content">
-                    <h4>Edit your mobile view</h4>
+                    <h4>Customized Strategies</h4>
                     <p>
-                      Sit amet consectetur adipiscing sed eiusmod tempor
-                      incididunt labore et dolore magnaes epsums
+                    Our services are tailored to your unique business goals and objectives, 
+                    providing personalized solutions to maximize your digital media success
                     </p>
                   </div>
                 </div>
@@ -438,10 +438,10 @@ const About = () => {
                 <div className="feature-item-three color-three wow fadeInRight delay-0-4s">
                   <i className="flaticon-settings" />
                   <div className="content">
-                    <h4>Add advanced features</h4>
+                    <h4>Data-Driven Decision Making</h4>
                     <p>
-                      Sit amet consectetur adipiscing sed eiusmod tempor
-                      incididunt labore et dolore magnaes epsums
+                    We leverage analytics and insights to inform our strategies and optimize performance, 
+                    continuously refining our approach for optimal results
                     </p>
                   </div>
                 </div>
@@ -450,10 +450,10 @@ const About = () => {
                 <div className="feature-item-three color-four wow fadeInRight delay-0-6s">
                   <i className="flaticon-optimization" />
                   <div className="content">
-                    <h4>Optimize for search engines</h4>
+                    <h4>Transparent Reporting</h4>
                     <p>
-                      Sit amet consectetur adipiscing sed eiusmod tempor
-                      incididunt labore et dolore magnaes epsums
+                    We provide comprehensive reports that detail our efforts, 
+                    allowing you to make informed decisions about your digital media investments
                     </p>
                   </div>
                 </div>

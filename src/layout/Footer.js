@@ -27,7 +27,7 @@ const Footer1 = () => (
               </Link>
             </div>
             <p>
-            We are full-service Digital Marketing Agency with offices in Tripoli, Dubai and Puebla. 
+            We are full-service Digital Marketing Agency with offices in Lebanon and UAE. 
             Our professional consultants can help you establish your business objectives.
             </p>
             <div className="social-style-two pt-5">
@@ -246,7 +246,7 @@ const DefaultFooter = () => (
               </Link>
             </div>
             <p>
-            We are full-service Digital Marketing Agency with offices in Tripoli, Dubai and Puebla. 
+            We are full-service Digital Marketing Agency with offices in Lebanon and UAE. 
             Our professional consultants can help you establish your business objectives.
             </p>
             <div className="social-style-two pt-5">

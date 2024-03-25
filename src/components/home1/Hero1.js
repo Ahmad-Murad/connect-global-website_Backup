@@ -47,7 +47,7 @@ const Hero1 = () => {
             }}
           >
             <a
-              href="https://www.youtube.com/watch?v=9Y7ma241N8k"
+              href="https://youtu.be/Y-sS_vGDOjU?si=H1BGfYfl6lTTS_Vr"
               className="mfp-iframe video-play"
             >
               <i className="fas fa-play" />
@@ -88,7 +88,7 @@ const Hero1 = () => {
             }}
           >
             <a
-              href="https://www.youtube.com/watch?v=9Y7ma241N8k"
+              href="https://youtu.be/Y-sS_vGDOjU?si=H1BGfYfl6lTTS_Vr"
               className="mfp-iframe video-play"
             >
               <i className="fas fa-play" />
@@ -129,7 +129,7 @@ const Hero1 = () => {
             }}
           >
             <a
-              href="https://www.youtube.com/watch?v=9Y7ma241N8k"
+              href="https://youtu.be/Y-sS_vGDOjU?si=H1BGfYfl6lTTS_Vrk"
               className="mfp-iframe video-play"
             >
               <i className="fas fa-play" />
