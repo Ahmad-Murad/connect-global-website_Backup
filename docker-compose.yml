@@ -4,14 +4,13 @@ services:
 
   frontend:
     container_name: frontend
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     volumes:
       - '.:/usr/src/app'
       - '/usr/src/app/node_modules'
     ports:
       - 3011:3000
-    environment:
-      - NODE_ENV=production
     stdin_open: true
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    command: npm run dev
