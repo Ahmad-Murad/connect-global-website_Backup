@@ -1,35 +1,23 @@
-# Use the official Node.js image as the base image
-FROM node:21-alpine as build
+# Use a lighter base image
+FROM node:14-alpine
 
-# Set the working directory in the container
+# Set working directory
 WORKDIR /usr/src/app
 
-# Copy package.json and package-lock.json to the working directory
+# Copy package.json and package-lock.json to WORKDIR
 COPY package*.json ./
 
 # Install dependencies
-RUN npm install
+RUN npm install --production
 
-# Copy the remaining source code to the working directory
+# Copy the rest of the application files
 COPY . .
 
-# Build the React app for production
+# Build the Next.js application
 RUN npm run build
 
-# Use Nginx as the production server
-FROM nginx:alpine
+# Expose the port (if necessary)
+EXPOSE 3000
 
-# Remove the default nginx configuration file
-RUN rm -rf /etc/nginx/conf.d/default.conf
-
-# Copy custom NGINX configuration for handling client-side routing
-COPY nginx.conf /etc/nginx/conf.d/
-
-# Copy the build output from the build stage to the NGINX HTML directory
-COPY --from=build /usr/src/app/build /usr/share/nginx/html
-
-# Expose port 80 to the outside world
-EXPOSE 80
-
-# Start NGINX server
-CMD ["nginx", "-g", "daemon off;"]
+# Command to run the application
+CMD ["npm","run","start"]
