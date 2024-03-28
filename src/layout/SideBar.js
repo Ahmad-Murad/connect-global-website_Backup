@@ -57,7 +57,7 @@ const SideBar = () => {
               <i className="fab fa-instagram" />
             </a>
             <a href="#">
-              <i className="fab fa-pinterest-p" />
+              <i className="fab fa-linkedin" />
             </a>
           </div>
         </div>

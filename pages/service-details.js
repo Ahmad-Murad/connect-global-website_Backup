@@ -19,8 +19,8 @@ const faqsData = [
     dec: "Yes! Word of mouth can be great, but a majority of consumers find and research companies online before making any purchases. An online presence gives your company credibility and boosts brand awareness",
   },
   {
-    title: "Can i uplode this  design in my personal work?",
-    dec: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam aperiam eaquey quae abillo inventore",
+    title: "How can Connect Media help my business?",
+    dec: "Our agency can help your business increase its online presence, attract more customers, improve brand visibility, and ultimately boost sales and revenue through targeted digital marketing strategies.",
   },
 ];
 const ServicesDetails = () => {
@@ -412,7 +412,7 @@ const ServicesDetails = () => {
               <div className="faq-content wow fadeInRight delay-0-2s">
                 <div className="section-title mb-40">
                   <span className="sub-title style-two mb-15">Faqs</span>
-                  <h2>Asked Questions about Website Design</h2>
+                  <h2>Asked Questions about Our Agency</h2>
                 </div>
                 <Accordion
                   defaultActiveKey="collapse0"

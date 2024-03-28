@@ -73,15 +73,16 @@ const Contact = () => {
                     <div className="col-md-6">
                       <div className="form-group">
                         <label htmlFor="select_subject">
-                          Select Requirments
+                          Select Service
                         </label>
                         <select name="select_subject" id="select_subject">
                           <option value="default" selected="">
                             Website customize
                           </option>
                           <option value="Design">Design</option>
-                          <option value="Development">Development</option>
+                          <option value="Development">App Development</option>
                           <option value="SEO">SEO</option>
+                          <option value="SEO">Social Media</option>
                         </select>
                       </div>
                     </div>
@@ -123,7 +124,7 @@ const Contact = () => {
                   <div className="content">
                     <span className="title">Location</span>
                     <span className="text">
-                      Lebanon, UAE, Mexico
+                      Lebanon, UAE
                     </span>
                   </div>
                 </div>
@@ -191,26 +192,50 @@ const Contact = () => {
                     src="assets/images/contact/location1.png"
                     alt="Location"
                   />
-                  <h5>New York</h5>
+                  <h5>Lebanon</h5>
                 </div>
                 <div className="bottom-part">
                   <ul>
                     <li>
-                      <i className="fal fa-map-marker-alt" /> 55 Main Street,
-                      New York
+                      <i className="fal fa-map-marker-alt" /> Tripoli, North Lebanon
                     </li>
                     <li>
                       <i className="far fa-envelope-open-text" />{" "}
-                      support@gmail.com
+                      info@connect-globale.com
                     </li>
                     <li>
-                      <i className="far fa-phone" /> +000 (123) 456 88
+                      <i className="far fa-phone" /> (+961) 79 139 952
                     </li>
                   </ul>
                 </div>
               </div>
             </div>
             <div className="col-lg-4 col-md-6">
+              <div className="location-address-item wow fadeInUp delay-0-2s">
+                <div className="top-part">
+                  <img
+                    src="assets/images/contact/location1.png"
+                    alt="Location"
+                  />
+                  <h5>UAE</h5>
+                </div>
+                <div className="bottom-part">
+                  <ul>
+                    <li>
+                      <i className="fal fa-map-marker-alt" /> Dubai, United Arab Emirates
+                    </li>
+                    <li>
+                      <i className="far fa-envelope-open-text" />{" "}
+                      info@connect-globale.com
+                    </li>
+                    <li>
+                      <i className="far fa-phone" /> (+971) 55 122 4211
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            {/* <div className="col-lg-4 col-md-6">
               <div className="location-address-item wow fadeInUp delay-0-4s">
                 <div className="top-part">
                   <img
@@ -235,33 +260,32 @@ const Contact = () => {
                   </ul>
                 </div>
               </div>
-            </div>
-            <div className="col-lg-4 col-md-6">
+            </div> */}
+            {/* <div className="col-lg-4 col-md-6">
               <div className="location-address-item wow fadeInUp delay-0-6s">
                 <div className="top-part">
                   <img
                     src="assets/images/contact/location3.png"
                     alt="Location"
                   />
-                  <h5>South Africa</h5>
+                  <h5>UAE</h5>
                 </div>
                 <div className="bottom-part">
                   <ul>
                     <li>
-                      <i className="fal fa-map-marker-alt" /> 55 Main Street,
-                      New York
+                      <i className="fal fa-map-marker-alt" /> Dubai, UAE
                     </li>
                     <li>
                       <i className="far fa-envelope-open-text" />{" "}
-                      support@gmail.com
+                      info@connect-globale.com
                     </li>
                     <li>
-                      <i className="far fa-phone" /> +000 (123) 456 88
+                      <i className="far fa-phone" /> (+971) 55 122 4211
                     </li>
                   </ul>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
@@ -270,7 +294,7 @@ const Contact = () => {
       <div className="contact-page-map wow fadeInUp delay-0-2s">
         <div className="our-location">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m12!1m10!1m3!1d142190.2862584524!2d-74.01298319978558!3d40.721725351435126!2m1!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sbd!4v1663473911885!5m2!1sen!2sbd"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d848049.4098112409!2d35.187988199556656!3d33.87180175892882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151f17028422aaad%3A0xcc7d34096c00f970!2sLebanon!5e0!3m2!1sen!2slb!4v1711625536797!5m2!1sen!2slb"
             style={{ border: 0, width: "100%" }}
             allowFullScreen=""
             loading="lazy"

@@ -5,10 +5,10 @@ const Footer = ({ footer }) => {
     case 1:
       return <Footer1 />;
     case 2:
-      return <Footer2 />;
+      return <Footer1 />;
 
     default:
-      return <DefaultFooter />;
+      return <Footer1 />;
   }
 };
 export default Footer;
@@ -22,7 +22,7 @@ const Footer1 = () => (
             <div className="footer-logo mb-25">
               <Link href="/">
                 <a>
-                  <img src="assets/images/logos/blackconnect.png" alt="Logo" />
+                  <img src="assets/images/logos/blackconnect-3.png" alt="Logo" />
                 </a>
               </Link>
             </div>
@@ -40,6 +40,9 @@ const Footer1 = () => (
               <a href="#">
                 <i className="fab fa-linkedin-in" />
               </a>
+              <a href="#">
+                <i className="fab fa-instagram" />
+              </a>
               {/* <a href="#">
                 <i className="fab fa-behance" />
               </a> */}
@@ -49,9 +52,27 @@ const Footer1 = () => (
         <div className="col-xl-4 col-md-6">
           <div className="footer-widget widget_nav_menu wow fadeInUp delay-0-4s">
             <h4 className="footer-title">Quick Links</h4>
-            <ul className="list-style-five">
+            <ul className="list-style-two">
               <li>
                 <Link href="/service-details">Our Services</Link>
+              </li>
+              <li>
+                <Link href="/seo">SEO</Link>
+              </li>
+              <li>
+                <Link href="/web-app">Website & App</Link>
+              </li>
+              <li>
+                <Link href="/social-media">Social Media</Link>
+              </li>
+              <li>
+                <Link href="/content">Content Creation</Link>
+              </li>
+              <li>
+                <Link href="/video">Video and Photoshoot</Link>
+              </li>
+              <li>
+                <Link href="/analytics">Analytics and Reporting</Link>
               </li>
               <li>
                 <Link href="/about">About Us</Link>
@@ -80,9 +101,9 @@ const Footer1 = () => (
               <li>
                 <Link href="/contact">Contact</Link>
               </li>
-              {/* <li>
-                <Link href="/service-details">Landing Pages Design</Link>
-              </li> */}
+              <li>
+                <Link href="/project-details">Our Projects</Link>
+              </li>
             </ul>
           </div>
         </div>

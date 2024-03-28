@@ -25,11 +25,11 @@ const Hero1 = () => {
               <span className="sub-title">
                 6 Years of Experience in digital marketing solutions
               </span>
-              <h1>Digital marketing solutions agency</h1>
+              <h1>Digital Marketing Solutions Agency</h1>
               <div className="slider-btns">
                 <Link href="/contact">
                   <a className="theme-btn">
-                    Get Started Us <i className="fas fa-angle-double-right" />
+                    Get Started <i className="fas fa-angle-double-right" />
                   </a>
                 </Link>
                 <Link href="/service-details">
@@ -70,7 +70,7 @@ const Hero1 = () => {
               <div className="slider-btns">
                 <Link href="/contact">
                   <a className="theme-btn">
-                    Get Started Us <i className="fas fa-angle-double-right" />
+                    Get Started <i className="fas fa-angle-double-right" />
                   </a>
                 </Link>
                 <Link href="/services">
@@ -111,7 +111,7 @@ const Hero1 = () => {
               <div className="slider-btns">
                 <Link href="/contact">
                   <a className="theme-btn">
-                    Get Started Us <i className="fas fa-angle-double-right" />
+                    Get Started <i className="fas fa-angle-double-right" />
                   </a>
                 </Link>
                 <Link href="/services">
