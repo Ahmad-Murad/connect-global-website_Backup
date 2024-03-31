@@ -10,7 +10,6 @@ import ClientsFeedback from "../src/components/home1/ClientsFeedback";
 import Hero1 from "../src/components/home1/Hero1";
 import RecentProjects from "../src/components/home1/RecentProjects";
 import Layout from "../src/layout/Layout";
-import WhatsAppButton from "../src/layout/Whatsapp";
 
 const Index = () => {
   return (
@@ -943,7 +942,6 @@ const Index = () => {
         </section>
         {/* Contact Area End */}
         {/* Blog Area start */}
-        <WhatsAppButton />
       </Layout>
     </Fragment>
   );
