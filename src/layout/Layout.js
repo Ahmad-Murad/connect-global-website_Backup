@@ -8,6 +8,7 @@ import Footer from "./Footer";
 import Header from "./Header";
 import ScrollTop from "./ScrollTop";
 import SideBar from "./SideBar";
+import WhatsAppButton from "../../src/layout/Whatsapp";
 
 const Layout = ({ children, header, className, footer, noHeader }) => {
   useEffect(() => {
@@ -34,6 +35,7 @@ const Layout = ({ children, header, className, footer, noHeader }) => {
         <SideBar />
         {children}
         {!footer && <CallToAction />}
+        <WhatsAppButton />
         <Footer footer={footer} />
         <ScrollTop />
       </div>
