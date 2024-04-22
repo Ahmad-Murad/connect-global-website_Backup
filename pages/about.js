@@ -201,22 +201,22 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Richard C. Harrison</Link>
+                  Said Mereb
                 </h5>
-                <span className="designation">Senior Manager</span>
+                <span className="designation">SEO</span>
                 <div className="social-style-one">
-                  <a href="#">
+                  {/* <a href="#">
                     <i className="fab fa-facebook-f" />
                   </a>
                   <a href="#">
                     <i className="fab fa-twitter" />
-                  </a>
+                  </a> */}
                   <a href="#">
                     <i className="fab fa-linkedin-in" />
                   </a>
-                  <a href="#">
+                  {/* <a href="#">
                     <i className="fab fa-instagram" />
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </div>
@@ -226,21 +226,12 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Richard C. Harrison</Link>
+                  Saleh Attal
                 </h5>
-                <span className="designation">Web Developer</span>
+                <span className="designation">Head of Sales</span>
                 <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
-                  <a href="#">
                     <i className="fab fa-linkedin-in" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-instagram" />
                   </a>
                 </div>
               </div>
@@ -251,21 +242,12 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Michael D. Jackson</Link>
+                Obaida Alnakdali
                 </h5>
-                <span className="designation">Business Developer</span>
+                <span className="designation">Software Developer</span>
                 <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
-                  <a href="#">
                     <i className="fab fa-linkedin-in" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-instagram" />
                   </a>
                 </div>
               </div>
@@ -276,21 +258,12 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Damian S. Madison</Link>
+                Samah Sayour
                 </h5>
-                <span className="designation">Product Designer</span>
+                <span className="designation">Web Developer</span>
                 <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
-                  <a href="#">
                     <i className="fab fa-linkedin-in" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-instagram" />
                   </a>
                 </div>
               </div>
@@ -301,21 +274,12 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Richard C. Harrison</Link>
+                Zeina Ibrahim
                 </h5>
-                <span className="designation">Senior Manager</span>
+                <span className="designation">Software Developer</span>
                 <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
-                  <a href="#">
                     <i className="fab fa-linkedin-in" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-instagram" />
                   </a>
                 </div>
               </div>
@@ -326,21 +290,12 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Richard C. Harrison</Link>
+                Essraa Aziz
                 </h5>
-                <span className="designation">Web Developer</span>
+                <span className="designation">Graphic Designer</span>
                 <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
-                  <a href="#">
                     <i className="fab fa-linkedin-in" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-instagram" />
                   </a>
                 </div>
               </div>
@@ -351,21 +306,12 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Michael D. Jackson</Link>
+                Sara Taleb
                 </h5>
-                <span className="designation">Business Developer</span>
+                <span className="designation">Graphic Designer</span>
                 <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
-                  <a href="#">
                     <i className="fab fa-linkedin-in" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-instagram" />
                   </a>
                 </div>
               </div>
@@ -376,21 +322,60 @@ const About = () => {
               </div>
               <div className="content">
                 <h5>
-                  <Link href="/team-profile">Damian S. Madison</Link>
+                Mayssam Hazim
                 </h5>
-                <span className="designation">Product Designer</span>
+                <span className="designation">Graphic Designer</span>
                 <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a>
                   <a href="#">
                     <i className="fab fa-linkedin-in" />
                   </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-10s">
+              <div className="image">
+                <img src="assets/images/team/member4.jpg" alt="Member" />
+              </div>
+              <div className="content">
+                <h5>
+                Dima Yassine
+                </h5>
+                <span className="designation">Graphic Designer</span>
+                <div className="social-style-one">
                   <a href="#">
-                    <i className="fab fa-instagram" />
+                    <i className="fab fa-linkedin-in" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-12s">
+              <div className="image">
+                <img src="assets/images/team/member4.jpg" alt="Member" />
+              </div>
+              <div className="content">
+                <h5>
+                Faten Ibrahim
+                </h5>
+                <span className="designation">Social Media Specialist</span>
+                <div className="social-style-one">
+                  <a href="#">
+                    <i className="fab fa-linkedin-in" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-14s">
+              <div className="image">
+                <img src="assets/images/team/member4.jpg" alt="Member" />
+              </div>
+              <div className="content">
+                <h5>
+                Marwan Yasser
+                </h5>
+                <span className="designation">Motion Designer</span>
+                <div className="social-style-one">
+                  <a href="#">
+                    <i className="fab fa-linkedin-in" />
                   </a>
                 </div>
               </div>
@@ -462,9 +447,26 @@ const About = () => {
           </div>
         </div>
       </section>
+      <br>
+      </br>
+      <br>
+      </br>
+      <br>
+      </br><br>
+      </br>
+      <br>
+      </br><br>
+      </br><br>
+      </br><br>
+      </br><br>
+      </br><br>
+      </br><br>
+      </br><br>
+      </br><br>
+      </br>
       {/* Feature Six Area end */}
       {/* Feedback Area start */}
-      <section className="feedback-area bgc-lighter pt-250 pb-130 rel z-1">
+      {/* <section className="feedback-area bgc-lighter pt-250 pb-130 rel z-1">
         <div className="container pt-130">
           <div className="row justify-content-center">
             <div className="col-xl-6 col-lg-8">
@@ -593,7 +595,7 @@ const About = () => {
         <div className="feedback-shape two">
           <img src="assets/images/feedback/man2.jpg" alt="Man Shape" />
         </div>
-      </section>
+      </section> */}
       {/* Feedback Area end */}
     </Layout>
   );

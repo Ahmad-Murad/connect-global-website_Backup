@@ -179,7 +179,7 @@ const ServicesDetails = () => {
             <div className="col-lg-6">
               <div className="responsive-design-image wow fadeInRight delay-0-2s">
                 <img
-                  src="assets/images/about/statistics-five.png"
+                  src="assets/images/about/SocialMedia.png"
                   alt="Responsive Design"
                 />
               </div>
@@ -195,7 +195,7 @@ const ServicesDetails = () => {
             <div className="col-lg-6">
               <div className="what-we-offer-image rmb-65 wow fadeInRight delay-0-2s">
                 <img
-                  src="assets/images/about/what-we-offer.png"
+                  src="assets/images/about/WordPressdesign.png"
                   alt="What We Offer"
                 />
               </div>
@@ -262,7 +262,7 @@ const ServicesDetails = () => {
             <div className="col-lg-6">
               <div className="responsive-design-image wow fadeInRight delay-0-2s">
                 <img
-                  src="assets/images/about/statistics-five.png"
+                  src="assets/images/about/MobileApp.jpg"
                   alt="Responsive Design"
                 />
               </div>
@@ -385,19 +385,19 @@ const ServicesDetails = () => {
                   <div className="col-6 col-small">
                     <img
                       className="image-one wow fadeInUp delay-0-2s"
-                      src="assets/images/faqs/faq1.jpg"
+                      src="assets/images/faqs/Artboard1.png"
                       alt="FAQs"
                     />
                     <img
                       className="image-two wow fadeInUp delay-0-4s"
-                      src="assets/images/faqs/faq2.jpg"
+                      src="assets/images/faqs/Artboard2.png"
                       alt="FAQs"
                     />
                   </div>
                   <div className="col-6 col-small">
                     <img
                       className="image-three mt-95 wow fadeInUp delay-0-6s"
-                      src="assets/images/faqs/faq3.jpg"
+                      src="assets/images/faqs/Artboard3.png"
                       alt="FAQs"
                     />
                     <div className="year-of-experience wow zoomIn delay-0-6s">

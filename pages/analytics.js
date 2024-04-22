@@ -37,7 +37,7 @@ const webapp = () => {
             <div className="col-lg-6">
               <div className="statistics-five-image wow fadeInLeft delay-0-2s">
                 <img
-                  src="assets/images/about/statistics-five.png"
+                  src="assets/images/about/servicess/Artboardanalysis.png"
                   alt="Statistics"
                 />
               </div>

@@ -105,7 +105,7 @@ const Index = () => {
             <div className="row justify-content-between align-items-center">
               <div className="col-lg-5">
                 <div className="about-image-one bg-squire-shape rmb-85 wow fadeInUp delay-0-2s">
-                  <img src="assets/images/about/about-one.jpg" alt="About us" />
+                  <img src="assets/images/about/aboutcompany.jpg" alt="About us" />
                   <img
                     className="image-left"
                     src="assets/images/shapes/image-left.png"
@@ -204,7 +204,7 @@ const Index = () => {
               <div className="col-lg-5">
                 <div className="statistics-three-image bg-squire-shape mb-30 wow fadeInLeft delay-0-3s">
                   <img
-                    src="assets/images/about/statictics.jpg"
+                    src="assets/images/about/STATISTICS.jpg"
                     alt="Statictics"
                   />
                   <img
@@ -275,12 +275,12 @@ const Index = () => {
                   <div className="image wow fadeInUp delay-0-2s">
                     <img
                       className="circle-text"
-                      src="assets/images/shapes/feature-image-top.png"
+                      src="assets/images/shapes/TEXET.png"
                       alt="Text"
                     />
                     <img
                       className="round"
-                      src="assets/images/features/feature-middle.png"
+                      src="assets/images/features/WEBDESIGN.png"
                       alt="Feature Middle"
                     />
                   </div>
@@ -446,12 +446,12 @@ const Index = () => {
                   <div className="image wow fadeInUp delay-0-2s">
                     <img
                       className="circle-text"
-                      src="assets/images/shapes/feature-image-top.png"
+                      src="assets/images/shapes/text3.png"
                       alt="Text"
                     />
                     <img
                       className="round"
-                      src="assets/images/features/feature-middle.png"
+                      src="assets/images/features/Digital Media.png"
                       alt="Feature Middle"
                     />
                   </div>

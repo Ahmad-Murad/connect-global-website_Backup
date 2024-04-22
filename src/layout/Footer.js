@@ -31,16 +31,13 @@ const Footer1 = () => (
             Our professional consultants can help you establish your business objectives.
             </p>
             <div className="social-style-two pt-5">
-              <a href="#">
+              <a href="https://www.facebook.com/ConnectGlobale?mibextid=ZbWKwL">
                 <i className="fab fa-facebook-f" />
               </a>
-              <a href="#">
-                <i className="fab fa-twitter" />
-              </a>
-              <a href="#">
+              <a href="https://www.linkedin.com/company/connect-media-globale/">
                 <i className="fab fa-linkedin-in" />
               </a>
-              <a href="#">
+              <a href="https://www.instagram.com/connect_media_agency_?igsh=MXExbXlpMGIyOWc4bg==">
                 <i className="fab fa-instagram" />
               </a>
               {/* <a href="#">

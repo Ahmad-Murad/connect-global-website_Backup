@@ -43,7 +43,7 @@ const Hero1 = () => {
           <div
             className="slider-video"
             style={{
-              backgroundImage: "url(assets/images/slider/slide1.jpg)",
+              backgroundImage: "url(assets/images/slider/Digital.jpg)",
             }}
           >
             <a
@@ -52,12 +52,12 @@ const Hero1 = () => {
             >
               <i className="fas fa-play" />
             </a>
-            <span className="video-title cd-headline clip">
+            {/* <span className="video-title cd-headline clip">
               <span className="cd-words-wrapper">
                 <b className="is-visible">Marketing</b>
                 <b>Development</b>
               </span>
-            </span>
+            </span> */}
           </div>
         </div>
         <div className="slider-item">
@@ -84,7 +84,7 @@ const Hero1 = () => {
           <div
             className="slider-video"
             style={{
-              backgroundImage: "url(assets/images/slider/slide2.jpg)",
+              backgroundImage: "url(assets/images/slider/WEB.jpg)",
             }}
           >
             <a
@@ -93,12 +93,12 @@ const Hero1 = () => {
             >
               <i className="fas fa-play" />
             </a>
-            <span className="video-title cd-headline clip">
+            {/* <span className="video-title cd-headline clip">
               <span className="cd-words-wrapper">
                 <b className="is-visible">Web Design</b>
                 <b>Development</b>
               </span>
-            </span>
+            </span> */}
           </div>
         </div>
         <div className="slider-item">
@@ -125,7 +125,7 @@ const Hero1 = () => {
           <div
             className="slider-video"
             style={{
-              backgroundImage: "url(assets/images/slider/slide1.jpg)",
+              backgroundImage: "url(assets/images/slider/mobileapp.jpg)",
             }}
           >
             <a
@@ -134,12 +134,12 @@ const Hero1 = () => {
             >
               <i className="fas fa-play" />
             </a>
-            <span className="video-title cd-headline clip">
+            {/* <span className="video-title cd-headline clip">
               <span className="cd-words-wrapper">
                 <b className="is-visible">Mobile App</b>
                 <b>Development</b>
               </span>
-            </span>
+            </span> */}
           </div>
         </div>
       </Slider>
