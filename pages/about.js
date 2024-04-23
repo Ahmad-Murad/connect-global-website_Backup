@@ -75,19 +75,19 @@ const About = () => {
                   <div className="col-sm-7 offset-1">
                     <img
                       className="image-one wow fadeInUp delay-0-4s"
-                      src="assets/images/about/ww-do-two1.jpg"
+                      src="assets/images/about/new.jpg"
                       alt="What We Do"
                     />
                   </div>
                   <div className="col-sm-4">
                     <img
                       className="image-two wow fadeInUp delay-0-6s"
-                      src="assets/images/about/ww-do-two2.jpg"
+                      src="assets/images/about/new2.jpg"
                       alt="What We Do"
                     />
                     <img
                       className="image-three wow fadeInUp delay-0-8s"
-                      src="assets/images/about/ww-do-two3.jpg"
+                      src="assets/images/about/new1.jpg"
                       alt="What We Do"
                     />
                   </div>
@@ -190,20 +190,20 @@ const About = () => {
             <div className="col-lg-6">
               <div className="section-title text-center mb-50">
                 <span className="sub-title style-two mb-15">Amazing Team</span>
-                <h2>We Have Well Experience Team Member</h2>
+                <h2>We Have Well Experienced Team Member</h2>
               </div>
             </div>
           </div>
           <Slider {...teamSliderActive} className="team-slider-active">
             <div className="team-member wow fadeInUp delay-0-2s">
-              <div className="image">
+              {/* <div className="image">
                 <img src="assets/images/team/member1.jpg" alt="Member" />
-              </div>
+              </div> */}
               <div className="content">
                 <h5>
                   Said Mereb
                 </h5>
-                <span className="designation">SEO</span>
+                <span className="designation">Founder & CEO</span>
                 <div className="social-style-one">
                   {/* <a href="#">
                     <i className="fab fa-facebook-f" />
@@ -221,9 +221,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-4s">
-              <div className="image">
-                <img src="assets/images/team/member2.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                   Saleh Attal
@@ -237,14 +234,11 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-6s">
-              <div className="image">
-                <img src="assets/images/team/member3.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Obaida Alnakdali
                 </h5>
-                <span className="designation">Software Developer</span>
+                <span className="designation">Full Stack Developer</span>
                 <div className="social-style-one">
                   <a href="#">
                     <i className="fab fa-linkedin-in" />
@@ -253,9 +247,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-8s">
-              <div className="image">
-                <img src="assets/images/team/member4.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Samah Sayour
@@ -269,9 +260,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-2s">
-              <div className="image">
-                <img src="assets/images/team/member1.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Zeina Ibrahim
@@ -285,9 +273,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-4s">
-              <div className="image">
-                <img src="assets/images/team/member2.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Essraa Aziz
@@ -301,9 +286,9 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-6s">
-              <div className="image">
+              {/* <div className="image">
                 <img src="assets/images/team/member3.jpg" alt="Member" />
-              </div>
+              </div> */}
               <div className="content">
                 <h5>
                 Sara Taleb
@@ -317,9 +302,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-8s">
-              <div className="image">
-                <img src="assets/images/team/member4.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Mayssam Hazim
@@ -333,9 +315,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-10s">
-              <div className="image">
-                <img src="assets/images/team/member4.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Dima Yassine
@@ -349,9 +328,6 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-12s">
-              <div className="image">
-                <img src="assets/images/team/member4.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Faten Ibrahim
@@ -365,14 +341,50 @@ const About = () => {
               </div>
             </div>
             <div className="team-member wow fadeInUp delay-0-14s">
-              <div className="image">
-                <img src="assets/images/team/member4.jpg" alt="Member" />
-              </div>
               <div className="content">
                 <h5>
                 Marwan Yasser
                 </h5>
                 <span className="designation">Motion Designer</span>
+                <div className="social-style-one">
+                  <a href="#">
+                    <i className="fab fa-linkedin-in" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-16s">
+              <div className="content">
+                <h5>
+                Omar 
+                </h5>
+                <span className="designation">SEO Specialist</span>
+                <div className="social-style-one">
+                  <a href="#">
+                    <i className="fab fa-linkedin-in" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-16s">
+              <div className="content">
+                <h5>
+                Salwa hamad 
+                </h5>
+                <span className="designation">Content Creator</span>
+                <div className="social-style-one">
+                  <a href="#">
+                    <i className="fab fa-linkedin-in" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-16s">
+              <div className="content">
+                <h5>
+                Ahmad Muin Dib 
+                </h5>
+                <span className="designation">Photographer</span>
                 <div className="social-style-one">
                   <a href="#">
                     <i className="fab fa-linkedin-in" />
