@@ -21,7 +21,7 @@ const MobileMenu = ({ logo }) => {
             <Link href="/">
               <a>
                 <Image
-                  src="/assets/images/logos/blackconnect-2.png"
+                  src="/assets/images/logos/baige-and-blue.png"
                   alt="Logo"
                   title="Logo"
                   width={160}
@@ -43,7 +43,19 @@ const MobileMenu = ({ logo }) => {
         </div>
         <Accordion.Collapse eventKey="nav" className="navbar-collapse clearfix">
           <ul className="navigation clearfix">
-            <li className="dropdown">
+          <li className="dropdown">
+        <Link href ="/">Home</Link>
+      </li>
+      <li className="dropdown">
+        <Link href ="/service-details">services</Link>
+      </li>
+      <li className="dropdown">
+        <Link href ="/about">About us</Link>
+      </li>
+      <li>
+        <Link href="/contact">Contact</Link>
+      </li>
+            {/* <li className="dropdown">
               <a href="#">Home</a>
               <ul style={activeLi("home")}>
                 <li className="dropdown">
@@ -231,7 +243,7 @@ const MobileMenu = ({ logo }) => {
             </li>
             <li>
               <Link href="/contact">Contact</Link>
-            </li>
+            </li> */}
           </ul>
         </Accordion.Collapse>
       </Accordion>
