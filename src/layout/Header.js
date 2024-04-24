@@ -362,8 +362,8 @@ const Menu = () => {
           <span className="fas fa-chevron-down" />
         </div> */}
       </li>
-      <li className="dropdown">
-        <Link href ="/project-creative">Project</Link>
+      {/* <li className="dropdown">
+        <Link href ="/project-creative">Project</Link> */}
         {/* <ul>
           <li>
             <Link href="/projects">Project Grid</Link>
@@ -381,7 +381,7 @@ const Menu = () => {
         <div className="dropdown-btn">
           <span className="fas fa-chevron-down" />
         </div> */}
-      </li>
+      {/* </li> */}
       <li className="dropdown">
         <Link href ="/about">About us</Link>
         {/* <ul> */}

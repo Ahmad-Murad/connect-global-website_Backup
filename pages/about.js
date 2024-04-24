@@ -356,7 +356,7 @@ const About = () => {
             <div className="team-member wow fadeInUp delay-0-16s">
               <div className="content">
                 <h5>
-                Omar 
+                Omar Kassem
                 </h5>
                 <span className="designation">SEO Specialist</span>
                 <div className="social-style-one">
@@ -385,6 +385,19 @@ const About = () => {
                 Ahmad Muin Dib 
                 </h5>
                 <span className="designation">Photographer</span>
+                <div className="social-style-one">
+                  <a href="#">
+                    <i className="fab fa-linkedin-in" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="team-member wow fadeInUp delay-0-18s">
+              <div className="content">
+                <h5>
+                Ahmad Alzouhbie 
+                </h5>
+                <span className="designation">Backend Developer</span>
                 <div className="social-style-one">
                   <a href="#">
                     <i className="fab fa-linkedin-in" />

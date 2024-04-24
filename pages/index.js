@@ -389,6 +389,7 @@ const Index = () => {
         {/* Project Area start */}
         <RecentProjects />
         {/* Project Area end */}
+        
         {/* digital media starts*/}
         <section className="design-feature-area overflow-hidden pt-130 pb-100 text-white bgc-black-with-lighting rel z-1">
           <div className="container">
@@ -818,7 +819,17 @@ const Index = () => {
         {/* Pricing Two Area end */}
         {/* Testimonial Area Start */}
         <br></br>
-        <ClientsFeedback />
+        {/* <ClientsFeedback /> */}
+        <br>
+        </br>
+        <br>
+        </br>
+        <br>
+        </br>
+        <br>
+        </br>
+        <br>
+        </br>
         {/* Testimonial Area End */}
         {/* Contact Area Start */}
         <section className="contact-area overflow-hidden py-130 bgc-black-with-lighting rel z-1">
