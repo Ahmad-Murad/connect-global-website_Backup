@@ -11,4 +11,4 @@ services:
       - 3011:3000
     stdin_open: true
     environment:
-      - NODE_ENV=production
+      - CHOKIDAR_USEPOLLING=true
