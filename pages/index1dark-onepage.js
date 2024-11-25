@@ -517,7 +517,7 @@ const IndexOnePage = () => {
             <div className="col-lg-10">
               <div className="section-title text-center mb-55 wow fadeInUp delay-0-2s">
                 <span className="sub-title mb-15">Working Process</span>
-                <h2>How does we works</h2>
+                <h2>How do we work ?</h2>
               </div>
             </div>
           </div>
@@ -589,7 +589,7 @@ const IndexOnePage = () => {
                   <div className="icon">
                     <i className="flaticon-target" />
                   </div>
-                  <h4>Have any Project On Minds ?</h4>
+                  <h4>Have any Project On Mind ?</h4>
                   <Link href="/contact">
                     <a className="details-btn">
                       <i className="far fa-arrow-right" />
