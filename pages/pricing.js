@@ -65,7 +65,7 @@ const Pricing = () => {
                             <li>Landing page design (10 pages)</li>
                             <li>HTML+CSS design (12 pages)</li>
                             <li>Social Media Marketing</li>
-                            <li>Domin hosting provider</li>
+                            <li>Domain hosting provider</li>
                             <li>Online support (24/7)</li>
                             <li>WordPres development</li>
                           </ul>
@@ -93,7 +93,7 @@ const Pricing = () => {
                             <li>Landing page design (10 pages)</li>
                             <li>HTML+CSS design (12 pages)</li>
                             <li>Social Media Marketing</li>
-                            <li>Domin hosting provider</li>
+                            <li>Domain hosting provider</li>
                             <li>Online support (24/7)</li>
                             <li>WordPres development</li>
                           </ul>
@@ -125,7 +125,7 @@ const Pricing = () => {
                             <li>Landing page design (10 pages)</li>
                             <li>HTML+CSS design (12 pages)</li>
                             <li>Social Media Marketing</li>
-                            <li>Domin hosting provider</li>
+                            <li>Domain hosting provider</li>
                             <li>Online support (24/7)</li>
                             <li>WordPres development</li>
                           </ul>
@@ -153,7 +153,7 @@ const Pricing = () => {
                             <li>Landing page design (10 pages)</li>
                             <li>HTML+CSS design (12 pages)</li>
                             <li>Social Media Marketing</li>
-                            <li>Domin hosting provider</li>
+                            <li>Domain hosting provider</li>
                             <li>Online support (24/7)</li>
                             <li>WordPres development</li>
                           </ul>
@@ -240,7 +240,7 @@ const Pricing = () => {
                         <li>Landing page design (10 pages)</li>
                         <li>HTML+CSS design (12 pages)</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -268,7 +268,7 @@ const Pricing = () => {
                         <li>Landing page design (10 pages)</li>
                         <li>HTML+CSS design (12 pages)</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -296,7 +296,7 @@ const Pricing = () => {
                         <li>Landing page design (10 pages)</li>
                         <li>HTML+CSS design (12 pages)</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -328,7 +328,7 @@ const Pricing = () => {
                         <li>Landing page design (10 pages)</li>
                         <li>HTML+CSS design (12 pages)</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -356,7 +356,7 @@ const Pricing = () => {
                         <li>Landing page design (10 pages)</li>
                         <li>HTML+CSS design (12 pages)</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -384,7 +384,7 @@ const Pricing = () => {
                         <li>Landing page design (10 pages)</li>
                         <li>HTML+CSS design (12 pages)</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -472,7 +472,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -500,7 +500,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -528,7 +528,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -556,7 +556,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -588,7 +588,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -616,7 +616,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -644,7 +644,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>
@@ -672,7 +672,7 @@ const Pricing = () => {
                         <li>Landing page design</li>
                         <li>HTML+CSS design</li>
                         <li>Social Media Marketing</li>
-                        <li>Domin hosting provider</li>
+                        <li>Domain hosting provider</li>
                         <li>Online support (24/7)</li>
                         <li>WordPres development</li>
                       </ul>

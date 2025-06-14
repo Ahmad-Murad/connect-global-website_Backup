@@ -429,7 +429,7 @@ const index3 = () => {
                       <i className="flaticon-startup" />
 
                       <Counter end={2365} />
-                      <span className="counter-title">Projects complete</span>
+                      <span className="counter-title">Projects completed</span>
                     </div>
                   </div>
                   <div className="col-xl-5 col-lg-6 col-md-5 col-sm-6">
@@ -452,7 +452,7 @@ const index3 = () => {
                     <div className="counter-item for-margin counter-text-wrap wow fadeInLeft delay-0-5s">
                       <i className="flaticon-trophy" />
                       <Counter end={6763} />
-                      <span className="counter-title">Projects complete</span>
+                      <span className="counter-title">Projects completed</span>
                     </div>
                   </div>
                 </div>

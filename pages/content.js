@@ -57,7 +57,7 @@ const Content = () => {
                 <span className="sub-title style-two mb-15">
                   Working Process
                 </span>
-                <h2>How does we works</h2>
+                <h2>How we work</h2>
               </div>
             </div>
           </div>
@@ -244,7 +244,7 @@ const Content = () => {
               <h4>Basic Plan</h4>
               <ul className="list-style-two">
                 <li>Landing page design (10 pages)</li>
-                <li>Domin hosting provider</li>
+                <li>Domain hosting provider</li>
                 <li>HTML+CSS design (12 pages)</li>
                 <li>Online support (24/7)</li>
                 <li>Social Media Marketing</li>
@@ -271,7 +271,7 @@ const Content = () => {
               <h4>Standard Plan</h4>
               <ul className="list-style-two">
                 <li>Landing page design (10 pages)</li>
-                <li>Domin hosting provider</li>
+                <li>Domain hosting provider</li>
                 <li>HTML+CSS design (12 pages)</li>
                 <li>Online support (24/7)</li>
                 <li>Social Media Marketing</li>
@@ -298,7 +298,7 @@ const Content = () => {
               <h4>Premium Plan</h4>
               <ul className="list-style-two">
                 <li>Landing page design (10 pages)</li>
-                <li>Domin hosting provider</li>
+                <li>Domain hosting provider</li>
                 <li>HTML+CSS design (12 pages)</li>
                 <li>Online support (24/7)</li>
                 <li>Social Media Marketing</li>

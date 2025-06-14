@@ -107,7 +107,7 @@ const Footer1 = () => (
         <div className="col-xl-4 col-lg-6 col-md-8">
           <div className="footer-widget widget_newsletter wow fadeInUp delay-0-6s">
             <h4 className="footer-title">Newsletter</h4>
-            <p>Sing up to get more every updates</p>
+            <p>Sign up to get more every updates</p>
             <form onSubmit={(e) => e.preventDefault()} action="#">
               <input type="email" placeholder="Enter email" required="" />
               <button className="theme-btn">
@@ -326,7 +326,7 @@ const DefaultFooter = () => (
         <div className="col-xl-4 col-lg-6 col-md-8">
           <div className="footer-widget widget_newsletter wow fadeInUp delay-0-6s">
             <h4 className="footer-title">Newsletter</h4>
-            <p>Sing up to get more every updates</p>
+            <p>Sign up to get more every updates</p>
             <form onSubmit={(e) => e.preventDefault()} action="#">
               <input type="email" placeholder="Enter email" required="" />
               <button className="theme-btn">

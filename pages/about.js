@@ -116,7 +116,7 @@ const About = () => {
                 <div className="counter-item mt-30 counter-text-wrap wow fadeInLeft delay-0-2s">
                   <i className="flaticon-startup" />
                   <Counter end={100} />
-                  <span className="counter-title">Projects complete</span>
+                  <span className="counter-title">Projects completed</span>
                 </div>
               </div>
               <div className="col-xl-3 col-sm-6">
@@ -165,7 +165,7 @@ const About = () => {
               <div className="video-content text-white pb-95 rpb-115 wow fadeInLeft delay-0-2s">
                 <div className="section-title mb-30">
                   <h2>
-                    10 years of experience in this world, being the first and
+                    10 years of experience in the field, being the first and
                     foremost choice of business people.
                   </h2>
                 </div>

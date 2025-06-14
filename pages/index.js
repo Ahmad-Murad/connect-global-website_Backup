@@ -171,14 +171,14 @@ const Index = () => {
                         <span className="sub-title mb-15">
                           Company Statistics
                         </span>
-                        <h2>We’ve some achievement from global partners</h2>
+                        <h2>We’ve achieved success with global partners</h2>
                       </div>
                     </div>
                     <div className="col-xl-4 col-lg-6 col-md-4 col-sm-6">
                       <div className="counter-item style-two counter-text-wrap wow fadeInRight delay-0-3s">
                         <i className="flaticon-startup" />
                         <Counter end={75} />
-                        <span className="counter-title">Projects complete</span>
+                        <span className="counter-title">Projects completed</span>
                         <p>Successfully executed to date</p>
                       </div>
                     </div>
@@ -186,7 +186,7 @@ const Index = () => {
                       <div className="counter-item style-two counter-text-wrap wow fadeInRight delay-0-5s">
                         <i className="flaticon-global" />
                         <Counter end={88} />
-                        <span className="counter-title">Global Client’s</span>
+                        <span className="counter-title">Global Clients</span>
                         <p>Serving a diverse clients across countries</p>
                       </div>
                     </div>
@@ -615,7 +615,7 @@ const Index = () => {
                       <span className="number">04</span>
                       <i className="flaticon-star" />
                     </div>
-                    <h4>Testing &amp; Lunch</h4>
+                    <h4>Testing &amp; Launch</h4>
                     <p>
                     Ensuring that all aspects are executed according to plan and delivering a final product that meets your expectations.
                     </p>
@@ -694,7 +694,7 @@ const Index = () => {
                       <li>Landing page design (10 pages)</li>
                       <li>HTML+CSS design (12 pages)</li>
                       <li>Social Media Marketing</li>
-                      <li>Domin hosting provider</li>
+                      <li>Domain hosting provider</li>
                       <li>Online support (24/7)</li>
                     </ul>
                     <div className="price-and-btn">
@@ -723,7 +723,7 @@ const Index = () => {
                       <li>Landing page design (10 pages)</li>
                       <li>HTML+CSS design (12 pages)</li>
                       <li>Social Media Marketing</li>
-                      <li>Domin hosting provider</li>
+                      <li>Domain hosting provider</li>
                       <li>Online support (24/7)</li>
                     </ul>
                     <div className="price-and-btn">
@@ -752,7 +752,7 @@ const Index = () => {
                       <li>Landing page design (10 pages)</li>
                       <li>HTML+CSS design (12 pages)</li>
                       <li>Social Media Marketing</li>
-                      <li>Domin hosting provider</li>
+                      <li>Domain hosting provider</li>
                       <li>Online support (24/7)</li>
                     </ul>
                     <div className="price-and-btn">
@@ -781,7 +781,7 @@ const Index = () => {
                       <li>Landing page design (10 pages)</li>
                       <li>HTML+CSS design (12 pages)</li>
                       <li>Social Media Marketing</li>
-                      <li>Domin hosting provider</li>
+                      <li>Domain hosting provider</li>
                       <li>Online support (24/7)</li>
                     </ul>
                     <div className="price-and-btn">

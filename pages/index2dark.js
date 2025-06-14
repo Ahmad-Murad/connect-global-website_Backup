@@ -522,7 +522,7 @@ const Index2Dark = () => {
                 <i className="flaticon-startup" />
 
                 <Counter end={2365} />
-                <span className="counter-title">Projects complete</span>
+                <span className="counter-title">Projects completed</span>
               </div>
             </div>
             <div className="col-xl-3 col-lg-4 col-6 col-small">
@@ -546,7 +546,7 @@ const Index2Dark = () => {
                 <i className="flaticon-trophy" />
 
                 <Counter end={6763} />
-                <span className="counter-title">Projects complete</span>
+                <span className="counter-title">Projects completed</span>
               </div>
             </div>
           </div>
@@ -890,7 +890,7 @@ const Index2Dark = () => {
               <h4>Basic Plan</h4>
               <ul className="list-style-two">
                 <li>Landing page design (10 pages)</li>
-                <li>Domin hosting provider</li>
+                <li>Domain hosting provider</li>
                 <li>HTML+CSS design (12 pages)</li>
                 <li>Online support (24/7)</li>
                 <li>Social Media Marketing</li>
@@ -917,7 +917,7 @@ const Index2Dark = () => {
               <h4>Standard Plan</h4>
               <ul className="list-style-two">
                 <li>Landing page design (10 pages)</li>
-                <li>Domin hosting provider</li>
+                <li>Domain hosting provider</li>
                 <li>HTML+CSS design (12 pages)</li>
                 <li>Online support (24/7)</li>
                 <li>Social Media Marketing</li>
@@ -944,7 +944,7 @@ const Index2Dark = () => {
               <h4>Premium Plan</h4>
               <ul className="list-style-two">
                 <li>Landing page design (10 pages)</li>
-                <li>Domin hosting provider</li>
+                <li>Domain hosting provider</li>
                 <li>HTML+CSS design (12 pages)</li>
                 <li>Online support (24/7)</li>
                 <li>Social Media Marketing</li>
