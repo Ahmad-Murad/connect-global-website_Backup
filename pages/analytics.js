@@ -22,10 +22,12 @@ const webapp = () => {
                   </h2>
                 </div>
                 <p>
-                Empower your decision-making process with our comprehensive analytics and reporting 
-                services. From monitoring website traffic to tracking campaign performance, we provide 
-                detailed insights and actionable data to help you optimize your strategies and achieve 
-                your business goals.
+                Our analytics and reporting services give you a clear, data-driven view of your 
+                digital performance. From tracking website traffic and user behavior to monitoring 
+                social media and campaign metrics, we provide in-depth insights that reveal what’s 
+                working—and what’s not. With detailed, actionable reports, we help you optimize 
+                your strategies, allocate resources effectively, and make smarter decisions to 
+                drive continuous growth and achieve your business objectives.
                 </p>
                 {/* <Link href="/about">
                   <a className="theme-btn mt-15">
@@ -37,7 +39,7 @@ const webapp = () => {
             <div className="col-lg-6">
               <div className="statistics-five-image wow fadeInLeft delay-0-2s">
                 <img
-                  src="assets/images/about/servicess/Artboardanalysis.png"
+                  src="assets/images/about/servicess/analytics.jpg"
                   alt="Statistics"
                 />
               </div>

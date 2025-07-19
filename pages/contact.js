@@ -12,12 +12,11 @@ const Contact = () => {
                 <div className="section-title mb-25">
                   <span className="sub-title style-two mb-15">Contact Us</span>
                   <h2>
-                    Let’s Start New Project or work Together! Contact With us
+                  Let’s Start a New Project or Work Together — Get in Touch With Us!
                   </h2>
                 </div>
                 <p>
-                Tell us about your project and what you’d like to achieve. 
-                One of our advisors will get in touch shortly.
+                Let us know what you're working on and what you hope to achieve. An advisor will contact you shortly.
                 </p>
                 <form
                   onSubmit={(e) => e.preventDefault()}

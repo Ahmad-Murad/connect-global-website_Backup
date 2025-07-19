@@ -121,7 +121,7 @@ const Footer1 = () => (
     <div className="footer-bottom mt-30 pt-25 pb-10">
       <div className="container">
         <div className="copyright-text text-center">
-          <p>© Copyright 2024 Connect Media. All right reserved</p>
+          <p>© Copyright 2025 Connect Media. All right reserved</p>
         </div>
       </div>
     </div>
@@ -342,7 +342,7 @@ const DefaultFooter = () => (
         <div className="row align-items-center">
           <div className="col-lg-6">
             <div className="copyright-text text-center text-lg-start">
-              <p>© Copyright 2024 Connect Media. All right reserved</p>
+              <p>© Copyright 2025 Connect Media. All right reserved</p>
             </div>
           </div>
           <div className="col-lg-6">

@@ -19,13 +19,13 @@ const About = () => {
               <div className="ww-do-two-content rmb-65 wow fadeInUp delay-0-2s">
                 <div className="section-title mb-30">
                   <span className="sub-title style-two mb-15">What We Do</span>
-                  <h2>We are Professional Digital Team</h2>
+                  <h2>We are a Professional Digital Team</h2>
                 </div>
                 <p>
-                We are more than just a marketing agency, with offices in Lebanon and UAE. 
-                we always strive to achieve amazing results for all our clients without exception, 
-                we have a dedicated marketing team whose goal is to constantly develop companies' 
-                businesses marketing strategies and lead them towards high levels of development and creativity.
+                With offices in Lebanon and the UAE, we are committed to delivering outstanding 
+                results for every client—without exception. Our dedicated marketing team continuously 
+                works to develop and refine business strategies that drive growth, spark creativity, 
+                and elevate brands to new heights in an ever-evolving digital landscape.
                 </p>
                 <div className="row pt-15">
                   <div className="col-sm-6">
@@ -35,8 +35,8 @@ const About = () => {
                       </div>
                       <h5>Communication</h5>
                       <p>
-                      We speak freely, we listen earnestly between each 
-                      other and our clients to collaborate effectively.
+                      We communicate openly and listen genuinely—to each other 
+                      and our clients—to foster effective collaboration.
                       </p>
                     </div>
                   </div>
@@ -47,8 +47,8 @@ const About = () => {
                       </div>
                       <h5>Honesty</h5>
                       <p>
-                      Trust and growth can not be achieved 
-                      without honesty and quality in everything.
+                      Trust and growth are impossible without honesty 
+                      and a commitment to quality in everything we do.
                       </p>
                     </div>
                   </div>
@@ -75,19 +75,19 @@ const About = () => {
                   <div className="col-sm-7 offset-1">
                     <img
                       className="image-one wow fadeInUp delay-0-4s"
-                      src="assets/images/about/new.jpg"
+                      src="assets/images/about/9.jpg"
                       alt="What We Do"
                     />
                   </div>
                   <div className="col-sm-4">
                     <img
                       className="image-two wow fadeInUp delay-0-6s"
-                      src="assets/images/about/new2.jpg"
+                      src="assets/images/about/8.jpg"
                       alt="What We Do"
                     />
                     <img
                       className="image-three wow fadeInUp delay-0-8s"
-                      src="assets/images/about/new1.jpg"
+                      src="assets/images/about/7.jpg"
                       alt="What We Do"
                     />
                   </div>
@@ -165,8 +165,8 @@ const About = () => {
               <div className="video-content text-white pb-95 rpb-115 wow fadeInLeft delay-0-2s">
                 <div className="section-title mb-30">
                   <h2>
-                    10 years of experience in the field, being the first and
-                    foremost choice of business people.
+                  With 10 years of experience, we’ve become the first 
+                  and foremost choice for business professionals.
                   </h2>
                 </div>
                 <ul className="list-style-three">
@@ -184,230 +184,20 @@ const About = () => {
       </section>
       {/* Video Area End */}
       {/* Team Area start */}
-      <section className="team-slider-area pt-210 pb-130 rel z-1">
-        <div className="container">
-          <div className="row justify-content-center">
-            <div className="col-lg-6">
-              <div className="section-title text-center mb-50">
-                <span className="sub-title style-two mb-15">Amazing Team</span>
-                <h2>We Have Well Experienced Team Member</h2>
-              </div>
-            </div>
-          </div>
-          <Slider {...teamSliderActive} className="team-slider-active">
-            <div className="team-member wow fadeInUp delay-0-2s">
-              {/* <div className="image">
-                <img src="assets/images/team/member1.jpg" alt="Member" />
-              </div> */}
-              <div className="content">
-                <h5>
-                  Said Mereb
-                </h5>
-                <span className="designation">Founder & CEO</span>
-                <div className="social-style-one">
-                  {/* <a href="#">
-                    <i className="fab fa-facebook-f" />
-                  </a>
-                  <a href="#">
-                    <i className="fab fa-twitter" />
-                  </a> */}
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                  {/* <a href="#">
-                    <i className="fab fa-instagram" />
-                  </a> */}
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-4s">
-              <div className="content">
-                <h5>
-                  Saleh Attal
-                </h5>
-                <span className="designation">Head of Sales</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-6s">
-              <div className="content">
-                <h5>
-                Obaida Alnakdali
-                </h5>
-                <span className="designation">Full Stack Developer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-8s">
-              <div className="content">
-                <h5>
-                Samah Sayour
-                </h5>
-                <span className="designation">Web Developer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-2s">
-              <div className="content">
-                <h5>
-                Zeina Ibrahim
-                </h5>
-                <span className="designation">Software Developer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-4s">
-              <div className="content">
-                <h5>
-                Essraa Aziz
-                </h5>
-                <span className="designation">Graphic Designer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-6s">
-              {/* <div className="image">
-                <img src="assets/images/team/member3.jpg" alt="Member" />
-              </div> */}
-              <div className="content">
-                <h5>
-                Sara Taleb
-                </h5>
-                <span className="designation">Graphic Designer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-8s">
-              <div className="content">
-                <h5>
-                Mayssam Hazim
-                </h5>
-                <span className="designation">Graphic Designer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-10s">
-              <div className="content">
-                <h5>
-                Dima Yassine
-                </h5>
-                <span className="designation">Graphic Designer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-12s">
-              <div className="content">
-                <h5>
-                Faten Ibrahim
-                </h5>
-                <span className="designation">Social Media Specialist</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-14s">
-              <div className="content">
-                <h5>
-                Marwan Yasser
-                </h5>
-                <span className="designation">Motion Designer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-16s">
-              <div className="content">
-                <h5>
-                Omar Kassem
-                </h5>
-                <span className="designation">SEO Specialist</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-16s">
-              <div className="content">
-                <h5>
-                Salwa hamad 
-                </h5>
-                <span className="designation">Content Creator</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-16s">
-              <div className="content">
-                <h5>
-                Ahmad Muin Dib 
-                </h5>
-                <span className="designation">Photographer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="team-member wow fadeInUp delay-0-18s">
-              <div className="content">
-                <h5>
-                Ahmad Alzouhbie 
-                </h5>
-                <span className="designation">Backend Developer</span>
-                <div className="social-style-one">
-                  <a href="#">
-                    <i className="fab fa-linkedin-in" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </Slider>
-        </div>
-      </section>
+      <br>
+      </br>
+      <br>
+      </br>
+      <br>
+      </br>
+      <br>
+      </br>
+      <br>
+      </br>
+      <br>
+      </br>
+      <br>
+      </br>
       {/* Team Area end */}
       {/* Feature Six Area start */}
       <section className="freature-area-six rel z-2">

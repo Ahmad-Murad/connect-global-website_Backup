@@ -22,12 +22,12 @@ const Content = () => {
                   </h2>
                 </div>
                 <p>
-                At Connect Media, we specialize in content marketing, a powerful strategy that 
-                connects businesses with their target audiences in meaningful ways. 
-                Through compelling and relevant content, we help brands engage with customers, 
-                build trust, and drive conversions. Our team of skilled writers, designers, 
-                and strategists collaborates closely with clients to develop tailored content 
-                that aligns with their brand identity and resonates with their audience.
+                At Connect Media, we specialize in content marketing—a powerful strategy 
+                that helps businesses connect with their target audiences in meaningful 
+                and lasting ways. Through compelling, relevant content, we enable brands 
+                to engage customers, build trust, and drive conversions. Our team of skilled 
+                writers, designers, and strategists works closely with each client to craft 
+                tailored content that aligns with their brand identity and resonates deeply with their audience.
                 </p>
                 {/* <Link href="/about">
                   <a className="theme-btn mt-15">
@@ -39,7 +39,7 @@ const Content = () => {
             <div className="col-lg-6">
               <div className="statistics-five-image wow fadeInLeft delay-0-2s">
                 <img
-                  src="assets/images/about/servicess/Artboardcontent.png"
+                  src="assets/images/about/servicess/content.jpg"
                   alt="Statistics"
                 />
               </div>

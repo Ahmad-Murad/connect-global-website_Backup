@@ -22,9 +22,12 @@ const webapp = () => {
                   </h2>
                 </div>
                 <p>
-                Take your social media presence to new heights with our expert management services.
-                We're here to help you build stronger connections with your audience and drive meaningful 
-                engagement across all platforms.
+                We go beyond just posting—we craft and execute tailored strategies that reflect 
+                your brand’s voice, values, and goals. Our team helps you build stronger, lasting 
+                connections with your audience by delivering consistent, high-quality content and 
+                fostering genuine engagement. From increasing visibility to encouraging interaction 
+                across all major platforms, we turn followers into loyal brand advocates who support 
+                and share your vision.
                 </p>
                 {/* <Link href="/about">
                   <a className="theme-btn mt-15">
@@ -36,7 +39,7 @@ const webapp = () => {
             <div className="col-lg-6">
               <div className="statistics-five-image wow fadeInLeft delay-0-2s">
                 <img
-                  src="assets/images/about/servicess/Artboardsocial.png"
+                  src="assets/images/about/servicess/socialmedia.jpg"
                   alt="Statistics"
                 />
               </div>

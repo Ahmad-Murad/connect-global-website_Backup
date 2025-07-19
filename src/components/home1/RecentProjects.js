@@ -32,7 +32,7 @@ const RecentProjects = () => {
           </div>
           <div className="project-content">
             <h4>
-              <Link href="/project-details">Creative Website design</Link>
+              Creative Website design
             </h4>
             <span className="category">Design Responsive</span>
           </div>

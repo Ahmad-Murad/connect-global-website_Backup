@@ -147,6 +147,83 @@ const ServicesDetails = () => {
           </div>
         </div>
       </section>
+      {/* cec crm and more*/}
+          <section className="what-we-offer my-130 rel z-1">
+      <div className="container">
+        <div className="row justify-content-between align-items-center">
+          
+          {/* Left Column - CEC */}
+          <div className="col-xl-5 col-lg-6">
+            <div className="what-we-offer-left mb-30 rmb-65 wow fadeInRight delay-0-2s">
+              <div className="section-title mb-25">
+                <span className="sub-title style-two mb-15">CEC</span>
+                <h2>Connect E-commerce</h2>
+              </div>
+              <p>
+                CEC is our all-in-one solution for e-commerce businesses looking
+                to drive online sales. It includes a complete ecosystem with mobile apps 
+                for the App Store and Play Store, along with a website, dashboard, and add-ons.
+              </p>
+            </div>
+          </div>
+
+          {/* Right Column - CPM */}
+          <div className="col-xl-5 col-lg-6">
+            <div className="what-we-offer-right mb-30 rmb-65 wow fadeInLeft delay-0-2s">
+              <div className="section-title mb-25">
+                <span className="sub-title style-two mb-15">CPM</span>
+                <h2>Connect Property System</h2>
+              </div>
+              <p>
+                CPM (Connect Property Management) is your all-in-one solution to streamline real estate operations.
+                It offers centralized management for properties, contracts, and payments, along with automated rent tracking
+                and detailed reporting to keep your business running efficiently.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section className="what-we-offer my-130 rel z-1">
+  <div className="container">
+    <div className="row justify-content-between align-items-center">
+      
+      {/* Left Column - CEC */}
+      <div className="col-xl-5 col-lg-6">
+        <div className="what-we-offer-left mb-30 rmb-65 wow fadeInRight delay-0-2s">
+          <div className="section-title mb-25">
+            <span className="sub-title style-two mb-15">Menu</span>
+            <h2>Restaurant Menu</h2>
+          </div>
+          <p>
+          A modern digital menu for restaurants. 
+          Not only it shows the menu, but it also lets the customers fully customise 
+          their order from size to even delivery or dine in, then directly send the order on WhatsApp.
+          </p>
+        </div>
+      </div>
+
+      {/* Right Column - CPM */}
+      <div className="col-xl-5 col-lg-6">
+        <div className="what-we-offer-right mb-30 rmb-65 wow fadeInLeft delay-0-2s">
+          <div className="section-title mb-25">
+            <span className="sub-title style-two mb-15">POS</span>
+            <h2>Point of Sale</h2>
+          </div>
+          <p>
+          A user-friendly POS system designed to simplify your sales process, 
+          offering a wide range of reports, advanced accounting features, 
+          real-time inventory management, and a suite of customizable add-ons to 
+          support various business operations and scale with your growth.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
       {/* Features Area end */}
       {/* digital media Area start */}
       <section className="responsive-design-area mb-130 rel z-1">
@@ -179,7 +256,7 @@ const ServicesDetails = () => {
             <div className="col-lg-6">
               <div className="responsive-design-image wow fadeInRight delay-0-2s">
                 <img
-                  src="assets/images/about/SocialMedia.png"
+                  src="assets/images/about/socialmedia.jpg"
                   alt="Responsive Design"
                 />
               </div>
@@ -262,7 +339,7 @@ const ServicesDetails = () => {
             <div className="col-lg-6">
               <div className="responsive-design-image wow fadeInRight delay-0-2s">
                 <img
-                  src="assets/images/about/MobileApp.jpg"
+                  src="assets/images/about/web.jpg"
                   alt="Responsive Design"
                 />
               </div>
@@ -286,11 +363,11 @@ const ServicesDetails = () => {
             <div className="col-lg-7">
               <div className="cta-two-content-two wow fadeInLeft delay-0-2s">
                 <div className="section-title mb-25">
-                  <h2>Very Much 91.50% Increase in Organic Traffic</h2>
+                  <h2>Smart Growth Strategies</h2>
                 </div>
                 <p>
-                We develop tailored strategies to increase your sales and attract new customers 
-                upsell you existing customer and even more we attract your competitor’s customer.
+                We develop tailored plans to increase sales, attract new customers, 
+                strengthen loyalty, and even capture the attention of your competitors’ audience.
                 </p>
                 <Link href="/contact">
                   <a className="theme-btn style-three white-btn mt-15">

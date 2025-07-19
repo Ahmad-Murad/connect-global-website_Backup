@@ -7,11 +7,11 @@ const CallToAction = () => {
         <div className="row justify-content-between align-items-center">
           <div className="col-xl-7 col-lg-9">
             <div className="section-title text-white mb-25 wow fadeInUp delay-0-2s">
-              <h2>Let’s Design Your New Website</h2>
+              <h2>Let’s Bring Your New Project to Life</h2>
               <p>
-                Do you want to have a website that stands out and impresses your
-                clients? Then we are ready to help! Click the button below to
-                contact us and discuss your ideas.
+              Whether it's a website, mobile app, marketing campaign, or any other digital 
+              initiative—we’re ready to help. Share your ideas with us, and together, 
+              we’ll create something exceptional.
               </p>
             </div>
           </div>

@@ -126,9 +126,9 @@ const Index = () => {
                       <div className="content">
                         <h4>Company Mission</h4>
                         <p>
-                        Our mission is to empower businesses to succeed in the digital realm by delivering 
-                        innovative and effective marketing solutions that drive growth, 
-                        engagement, and profitability.
+                        Our Mission is to empower businesses to succeed in the digital realm 
+                        by delivering innovative, results-driven marketing solutions that fuel 
+                        growth, enhance engagement, and increase profitability.    
                         </p>
                       </div>
                     </li>
@@ -136,9 +136,9 @@ const Index = () => {
                       <div className="content">
                         <h4>Company Vision</h4>
                         <p>
-                        Our vision is to become a global leader in digital marketing, 
-                        known for our commitment to excellence, innovation,
-                        and customer satisfaction.
+                        Our Vision is to become a global leader in digital marketing—recognized 
+                        for our commitment to excellence, innovation, and outstanding customer 
+                        satisfaction.
                         </p>
                       </div>
                     </li>
@@ -146,9 +146,8 @@ const Index = () => {
                       <div className="content">
                         <h4>Company Goal</h4>
                         <p>
-                        Our goal is to exceed our clients' expectations by delivering 
-                        results-driven digital marketing strategies and campaigns 
-                        that yield measurable success. 
+                        Our Goal to exceed our client's expectations by delivering results-driven 
+                        digital marketing strategies and campaigns that generate measurable, lasting success. 
                         </p>
                       </div>
                     </li>

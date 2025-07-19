@@ -22,12 +22,11 @@ const webapp = () => {
                   </h2>
                 </div>
                 <p>
-                From concept to execution, our team of experienced developers and designers works 
-                closely with clients to bring their digital visions to life. Whether it's creating 
-                a sleek and responsive website or designing a user-friendly mobile application, 
-                we prioritize quality, functionality, and user experience. With our expertise in 
-                cutting-edge technologies and industry best practices, we deliver customized solutions
-                that meet the unique needs of each client, helping them stand out in today's 
+                From concept to launch, our experienced team of developers and designers collaborates 
+                closely with clients to bring their digital visions to life. Whether it’s crafting a sleek, 
+                responsive website or designing an intuitive mobile application, we prioritize quality, 
+                functionality, and user experience. Leveraging the latest technologies and industry best practices, 
+                we deliver tailored solutions that meet each client’s unique needs—helping them stand out in today’s 
                 competitive digital landscape.
                 </p>
                 {/* <Link href="/about">
@@ -40,7 +39,7 @@ const webapp = () => {
             <div className="col-lg-6">
               <div className="statistics-five-image wow fadeInLeft delay-0-2s">
                 <img
-                  src="assets/images/about/servicess/Artboardweb.png"
+                  src="assets/images/about/servicess/web.jpg"
                   alt="Statistics"
                 />
               </div>
